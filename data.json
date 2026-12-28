@@ -1,0 +1,8738 @@
+{
+ "year": 2027,
+ "holidaysReadOn": "2026-12-23",
+ "places": [
+  {
+   "code": "US",
+   "name": "United States",
+   "workdays": "https://k7labs.dev/workdays/united-states-2027/",
+   "bridge": "https://k7labs.dev/bridge/united-states-2027/",
+   "workingDays": 249,
+   "holidaysOnWeekdays": 12,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 23
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 21
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "New Year's Day",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-01-18",
+     "weekday": "Monday",
+     "name": "Martin Luther King Jr. Day",
+     "localName": "Martin Luther King Jr. Day",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-02-15",
+     "weekday": "Monday",
+     "name": "Presidents' Day (Washington's Birthday)",
+     "localName": "Presidents' Day (Washington's Birthday)",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-31",
+     "weekday": "Monday",
+     "name": "Memorial Day",
+     "localName": "Memorial Day",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-06-18",
+     "weekday": "Friday",
+     "name": "Juneteenth National Independence Day (observed)",
+     "localName": "Juneteenth National Independence Day",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-07-05",
+     "weekday": "Monday",
+     "name": "Independence Day (observed)",
+     "localName": "Independence Day",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-09-06",
+     "weekday": "Monday",
+     "name": "Labor Day",
+     "localName": "Labor Day",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-10-11",
+     "weekday": "Monday",
+     "name": "Columbus Day",
+     "localName": "Columbus Day",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-11-11",
+     "weekday": "Thursday",
+     "name": "Veterans Day",
+     "localName": "Veterans Day",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-11-25",
+     "weekday": "Thursday",
+     "name": "Thanksgiving Day",
+     "localName": "Thanksgiving Day",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-12-24",
+     "weekday": "Friday",
+     "name": "Christmas Day (observed)",
+     "localName": "Christmas Day",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-12-31",
+     "weekday": "Friday",
+     "name": "New Year's Day (observed, for 2028)",
+     "localName": "New Year's Day",
+     "onWeekend": false
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-01-16",
+     "to": "2027-01-18",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-18"
+     ]
+    },
+    {
+     "from": "2027-02-13",
+     "to": "2027-02-15",
+     "daysOff": 3,
+     "holidays": [
+      "2027-02-15"
+     ]
+    },
+    {
+     "from": "2027-05-29",
+     "to": "2027-05-31",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-31"
+     ]
+    },
+    {
+     "from": "2027-06-18",
+     "to": "2027-06-20",
+     "daysOff": 3,
+     "holidays": [
+      "2027-06-18"
+     ]
+    },
+    {
+     "from": "2027-07-03",
+     "to": "2027-07-05",
+     "daysOff": 3,
+     "holidays": [
+      "2027-07-05"
+     ]
+    },
+    {
+     "from": "2027-09-04",
+     "to": "2027-09-06",
+     "daysOff": 3,
+     "holidays": [
+      "2027-09-06"
+     ]
+    },
+    {
+     "from": "2027-10-09",
+     "to": "2027-10-11",
+     "daysOff": 3,
+     "holidays": [
+      "2027-10-11"
+     ]
+    },
+    {
+     "from": "2027-12-24",
+     "to": "2027-12-26",
+     "daysOff": 3,
+     "holidays": [
+      "2027-12-24"
+     ]
+    },
+    {
+     "from": "2027-12-31",
+     "to": "2028-01-02",
+     "daysOff": 3,
+     "holidays": [
+      "2027-12-31"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-01-19",
+      "2027-01-20",
+      "2027-01-21",
+      "2027-01-22"
+     ],
+     "from": "2027-01-16",
+     "to": "2027-01-24",
+     "daysOff": 9,
+     "holidays": [
+      "2027-01-18"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-02-16",
+      "2027-02-17",
+      "2027-02-18",
+      "2027-02-19"
+     ],
+     "from": "2027-02-13",
+     "to": "2027-02-21",
+     "daysOff": 9,
+     "holidays": [
+      "2027-02-15"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-06-01",
+      "2027-06-02",
+      "2027-06-03",
+      "2027-06-04"
+     ],
+     "from": "2027-05-29",
+     "to": "2027-06-06",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-31"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-06-14",
+      "2027-06-15",
+      "2027-06-16",
+      "2027-06-17"
+     ],
+     "from": "2027-06-12",
+     "to": "2027-06-20",
+     "daysOff": 9,
+     "holidays": [
+      "2027-06-18"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-07-06",
+      "2027-07-07",
+      "2027-07-08",
+      "2027-07-09"
+     ],
+     "from": "2027-07-03",
+     "to": "2027-07-11",
+     "daysOff": 9,
+     "holidays": [
+      "2027-07-05"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-09-07",
+      "2027-09-08",
+      "2027-09-09",
+      "2027-09-10"
+     ],
+     "from": "2027-09-04",
+     "to": "2027-09-12",
+     "daysOff": 9,
+     "holidays": [
+      "2027-09-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-10-12",
+      "2027-10-13",
+      "2027-10-14",
+      "2027-10-15"
+     ],
+     "from": "2027-10-09",
+     "to": "2027-10-17",
+     "daysOff": 9,
+     "holidays": [
+      "2027-10-11"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-11-08",
+      "2027-11-09",
+      "2027-11-10",
+      "2027-11-12"
+     ],
+     "from": "2027-11-06",
+     "to": "2027-11-14",
+     "daysOff": 9,
+     "holidays": [
+      "2027-11-11"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-11-12"
+     ],
+     "from": "2027-11-11",
+     "to": "2027-11-14",
+     "daysOff": 4,
+     "holidays": [
+      "2027-11-11"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-11-22",
+      "2027-11-23",
+      "2027-11-24",
+      "2027-11-26"
+     ],
+     "from": "2027-11-20",
+     "to": "2027-11-28",
+     "daysOff": 9,
+     "holidays": [
+      "2027-11-25"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-11-26"
+     ],
+     "from": "2027-11-25",
+     "to": "2027-11-28",
+     "daysOff": 4,
+     "holidays": [
+      "2027-11-25"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-12-27",
+      "2027-12-28",
+      "2027-12-29",
+      "2027-12-30"
+     ],
+     "from": "2027-12-24",
+     "to": "2028-01-02",
+     "daysOff": 10,
+     "holidays": [
+      "2027-12-24",
+      "2027-12-31"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "GB-ENG",
+   "name": "England",
+   "workdays": "https://k7labs.dev/workdays/england-2027/",
+   "bridge": "https://k7labs.dev/bridge/england-2027/",
+   "workingDays": 253,
+   "holidaysOnWeekdays": 8,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 21
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "New Year's Day",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-26",
+     "weekday": "Friday",
+     "name": "Good Friday",
+     "localName": "Good Friday",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Monday",
+     "name": "Easter Monday",
+     "localName": "Easter Monday",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-03",
+     "weekday": "Monday",
+     "name": "Early May Bank Holiday",
+     "localName": "Early May Bank Holiday",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-31",
+     "weekday": "Monday",
+     "name": "Spring Bank Holiday",
+     "localName": "Spring Bank Holiday",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-08-30",
+     "weekday": "Monday",
+     "name": "Summer Bank Holiday",
+     "localName": "Summer Bank Holiday",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-12-27",
+     "weekday": "Monday",
+     "name": "Christmas Day (substitute day)",
+     "localName": "Christmas Day",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-12-28",
+     "weekday": "Tuesday",
+     "name": "Boxing Day (substitute day)",
+     "localName": "Boxing Day",
+     "onWeekend": false
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-03-26",
+     "to": "2027-03-29",
+     "daysOff": 4,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "from": "2027-05-01",
+     "to": "2027-05-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-03"
+     ]
+    },
+    {
+     "from": "2027-05-29",
+     "to": "2027-05-31",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-31"
+     ]
+    },
+    {
+     "from": "2027-08-28",
+     "to": "2027-08-30",
+     "daysOff": 3,
+     "holidays": [
+      "2027-08-30"
+     ]
+    },
+    {
+     "from": "2027-12-25",
+     "to": "2027-12-28",
+     "daysOff": 4,
+     "holidays": [
+      "2027-12-27",
+      "2027-12-28"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-22",
+      "2027-03-23",
+      "2027-03-24",
+      "2027-03-25"
+     ],
+     "from": "2027-03-20",
+     "to": "2027-03-29",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02"
+     ],
+     "from": "2027-03-26",
+     "to": "2027-04-04",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-04",
+      "2027-05-05",
+      "2027-05-06",
+      "2027-05-07"
+     ],
+     "from": "2027-05-01",
+     "to": "2027-05-09",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-03"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-06-01",
+      "2027-06-02",
+      "2027-06-03",
+      "2027-06-04"
+     ],
+     "from": "2027-05-29",
+     "to": "2027-06-06",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-31"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-08-31",
+      "2027-09-01",
+      "2027-09-02",
+      "2027-09-03"
+     ],
+     "from": "2027-08-28",
+     "to": "2027-09-05",
+     "daysOff": 9,
+     "holidays": [
+      "2027-08-30"
+     ]
+    },
+    {
+     "leaveDays": 5,
+     "leave": [
+      "2027-12-20",
+      "2027-12-21",
+      "2027-12-22",
+      "2027-12-23",
+      "2027-12-24"
+     ],
+     "from": "2027-12-18",
+     "to": "2027-12-28",
+     "daysOff": 11,
+     "holidays": [
+      "2027-12-27",
+      "2027-12-28"
+     ]
+    },
+    {
+     "leaveDays": 8,
+     "leave": [
+      "2027-12-20",
+      "2027-12-21",
+      "2027-12-22",
+      "2027-12-23",
+      "2027-12-24",
+      "2027-12-29",
+      "2027-12-30",
+      "2027-12-31"
+     ],
+     "from": "2027-12-18",
+     "to": "2028-01-03",
+     "daysOff": 17,
+     "holidays": [
+      "2027-12-27",
+      "2027-12-28",
+      "2028-01-03"
+     ]
+    },
+    {
+     "leaveDays": 3,
+     "leave": [
+      "2027-12-29",
+      "2027-12-30",
+      "2027-12-31"
+     ],
+     "from": "2027-12-25",
+     "to": "2028-01-03",
+     "daysOff": 10,
+     "holidays": [
+      "2027-12-27",
+      "2027-12-28",
+      "2028-01-03"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "IE",
+   "name": "Ireland",
+   "workdays": "https://k7labs.dev/workdays/ireland-2027/",
+   "bridge": "https://k7labs.dev/bridge/ireland-2027/",
+   "workingDays": 253,
+   "holidaysOnWeekdays": 8,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 23
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "New Year's Day",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-02-01",
+     "weekday": "Monday",
+     "name": "St Brigid's Day",
+     "localName": "St Brigid's Day",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-17",
+     "weekday": "Wednesday",
+     "name": "St Patrick's Day",
+     "localName": "St Patrick's Day",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Monday",
+     "name": "Easter Monday",
+     "localName": "Easter Monday",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-03",
+     "weekday": "Monday",
+     "name": "May Bank Holiday",
+     "localName": "May Bank Holiday",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-06-07",
+     "weekday": "Monday",
+     "name": "June Bank Holiday",
+     "localName": "June Bank Holiday",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-08-02",
+     "weekday": "Monday",
+     "name": "August Bank Holiday",
+     "localName": "August Bank Holiday",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-10-25",
+     "weekday": "Monday",
+     "name": "October Bank Holiday",
+     "localName": "October Bank Holiday",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-12-25",
+     "weekday": "Saturday",
+     "name": "Christmas Day",
+     "localName": "Christmas Day",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-26",
+     "weekday": "Sunday",
+     "name": "St Stephen's Day",
+     "localName": "St Stephen's Day",
+     "onWeekend": true
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-01-30",
+     "to": "2027-02-01",
+     "daysOff": 3,
+     "holidays": [
+      "2027-02-01"
+     ]
+    },
+    {
+     "from": "2027-03-27",
+     "to": "2027-03-29",
+     "daysOff": 3,
+     "holidays": [
+      "2027-03-29"
+     ]
+    },
+    {
+     "from": "2027-05-01",
+     "to": "2027-05-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-03"
+     ]
+    },
+    {
+     "from": "2027-06-05",
+     "to": "2027-06-07",
+     "daysOff": 3,
+     "holidays": [
+      "2027-06-07"
+     ]
+    },
+    {
+     "from": "2027-07-31",
+     "to": "2027-08-02",
+     "daysOff": 3,
+     "holidays": [
+      "2027-08-02"
+     ]
+    },
+    {
+     "from": "2027-10-23",
+     "to": "2027-10-25",
+     "daysOff": 3,
+     "holidays": [
+      "2027-10-25"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-02-02",
+      "2027-02-03",
+      "2027-02-04",
+      "2027-02-05"
+     ],
+     "from": "2027-01-30",
+     "to": "2027-02-07",
+     "daysOff": 9,
+     "holidays": [
+      "2027-02-01"
+     ]
+    },
+    {
+     "leaveDays": 2,
+     "leave": [
+      "2027-03-15",
+      "2027-03-16"
+     ],
+     "from": "2027-03-13",
+     "to": "2027-03-17",
+     "daysOff": 5,
+     "holidays": [
+      "2027-03-17"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-15",
+      "2027-03-16",
+      "2027-03-18",
+      "2027-03-19"
+     ],
+     "from": "2027-03-13",
+     "to": "2027-03-21",
+     "daysOff": 9,
+     "holidays": [
+      "2027-03-17"
+     ]
+    },
+    {
+     "leaveDays": 2,
+     "leave": [
+      "2027-03-18",
+      "2027-03-19"
+     ],
+     "from": "2027-03-17",
+     "to": "2027-03-21",
+     "daysOff": 5,
+     "holidays": [
+      "2027-03-17"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02"
+     ],
+     "from": "2027-03-27",
+     "to": "2027-04-04",
+     "daysOff": 9,
+     "holidays": [
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-04",
+      "2027-05-05",
+      "2027-05-06",
+      "2027-05-07"
+     ],
+     "from": "2027-05-01",
+     "to": "2027-05-09",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-03"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-06-08",
+      "2027-06-09",
+      "2027-06-10",
+      "2027-06-11"
+     ],
+     "from": "2027-06-05",
+     "to": "2027-06-13",
+     "daysOff": 9,
+     "holidays": [
+      "2027-06-07"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-08-03",
+      "2027-08-04",
+      "2027-08-05",
+      "2027-08-06"
+     ],
+     "from": "2027-07-31",
+     "to": "2027-08-08",
+     "daysOff": 9,
+     "holidays": [
+      "2027-08-02"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-10-26",
+      "2027-10-27",
+      "2027-10-28",
+      "2027-10-29"
+     ],
+     "from": "2027-10-23",
+     "to": "2027-10-31",
+     "daysOff": 9,
+     "holidays": [
+      "2027-10-25"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "DE",
+   "name": "Germany",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "bridge": "https://k7labs.dev/bridge/germany-2027/",
+   "workingDays": 256,
+   "holidaysOnWeekdays": 5,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 23
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "Neujahr",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-26",
+     "weekday": "Friday",
+     "name": "Good Friday",
+     "localName": "Karfreitag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Monday",
+     "name": "Easter Monday",
+     "localName": "Ostermontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-01",
+     "weekday": "Saturday",
+     "name": "Labour Day",
+     "localName": "Tag der Arbeit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-06",
+     "weekday": "Thursday",
+     "name": "Ascension Day",
+     "localName": "Christi Himmelfahrt",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-17",
+     "weekday": "Monday",
+     "name": "Whit Monday",
+     "localName": "Pfingstmontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-10-03",
+     "weekday": "Sunday",
+     "name": "German Unity Day",
+     "localName": "Tag der Deutschen Einheit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-25",
+     "weekday": "Saturday",
+     "name": "Christmas Day",
+     "localName": "Erster Weihnachtstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-26",
+     "weekday": "Sunday",
+     "name": "Second Day of Christmas",
+     "localName": "Zweiter Weihnachtstag",
+     "onWeekend": true
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-03-26",
+     "to": "2027-03-29",
+     "daysOff": 4,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "from": "2027-05-15",
+     "to": "2027-05-17",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-17"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-22",
+      "2027-03-23",
+      "2027-03-24",
+      "2027-03-25"
+     ],
+     "from": "2027-03-20",
+     "to": "2027-03-29",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02"
+     ],
+     "from": "2027-03-26",
+     "to": "2027-04-04",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-03",
+      "2027-05-04",
+      "2027-05-05",
+      "2027-05-07"
+     ],
+     "from": "2027-05-01",
+     "to": "2027-05-09",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-07"
+     ],
+     "from": "2027-05-06",
+     "to": "2027-05-09",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-18",
+      "2027-05-19",
+      "2027-05-20",
+      "2027-05-21"
+     ],
+     "from": "2027-05-15",
+     "to": "2027-05-23",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-17"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "AT",
+   "name": "Austria",
+   "workdays": "https://k7labs.dev/workdays/austria-2027/",
+   "bridge": "https://k7labs.dev/bridge/austria-2027/",
+   "workingDays": 252,
+   "holidaysOnWeekdays": 9,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 3,
+     "workingDays": 18
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 22
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "Neujahr",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-01-06",
+     "weekday": "Wednesday",
+     "name": "Epiphany",
+     "localName": "Heilige Drei Könige",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Monday",
+     "name": "Easter Monday",
+     "localName": "Ostermontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-01",
+     "weekday": "Saturday",
+     "name": "Labour Day",
+     "localName": "Staatsfeiertag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-06",
+     "weekday": "Thursday",
+     "name": "Ascension Day",
+     "localName": "Christi Himmelfahrt",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-17",
+     "weekday": "Monday",
+     "name": "Whit Monday",
+     "localName": "Pfingstmontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-27",
+     "weekday": "Thursday",
+     "name": "Corpus Christi",
+     "localName": "Fronleichnam",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-08-15",
+     "weekday": "Sunday",
+     "name": "Assumption Day",
+     "localName": "Mariä Himmelfahrt",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-10-26",
+     "weekday": "Tuesday",
+     "name": "National Day",
+     "localName": "Nationalfeiertag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-11-01",
+     "weekday": "Monday",
+     "name": "All Saints' Day",
+     "localName": "Allerheiligen",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-12-08",
+     "weekday": "Wednesday",
+     "name": "Immaculate Conception",
+     "localName": "Mariä Empfängnis",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-12-25",
+     "weekday": "Saturday",
+     "name": "Christmas Day",
+     "localName": "Christtag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-26",
+     "weekday": "Sunday",
+     "name": "Saint Stephen's Day",
+     "localName": "Stephanstag",
+     "onWeekend": true
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-03-27",
+     "to": "2027-03-29",
+     "daysOff": 3,
+     "holidays": [
+      "2027-03-29"
+     ]
+    },
+    {
+     "from": "2027-05-15",
+     "to": "2027-05-17",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-17"
+     ]
+    },
+    {
+     "from": "2027-10-30",
+     "to": "2027-11-01",
+     "daysOff": 3,
+     "holidays": [
+      "2027-11-01"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 2,
+     "leave": [
+      "2027-01-04",
+      "2027-01-05"
+     ],
+     "from": "2027-01-01",
+     "to": "2027-01-06",
+     "daysOff": 6,
+     "holidays": [
+      "2027-01-01",
+      "2027-01-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-01-04",
+      "2027-01-05",
+      "2027-01-07",
+      "2027-01-08"
+     ],
+     "from": "2027-01-01",
+     "to": "2027-01-10",
+     "daysOff": 10,
+     "holidays": [
+      "2027-01-01",
+      "2027-01-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02"
+     ],
+     "from": "2027-03-27",
+     "to": "2027-04-04",
+     "daysOff": 9,
+     "holidays": [
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-03",
+      "2027-05-04",
+      "2027-05-05",
+      "2027-05-07"
+     ],
+     "from": "2027-05-01",
+     "to": "2027-05-09",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-07"
+     ],
+     "from": "2027-05-06",
+     "to": "2027-05-09",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-18",
+      "2027-05-19",
+      "2027-05-20",
+      "2027-05-21"
+     ],
+     "from": "2027-05-15",
+     "to": "2027-05-23",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-17"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-24",
+      "2027-05-25",
+      "2027-05-26",
+      "2027-05-28"
+     ],
+     "from": "2027-05-22",
+     "to": "2027-05-30",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-27"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-28"
+     ],
+     "from": "2027-05-27",
+     "to": "2027-05-30",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-27"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-10-25"
+     ],
+     "from": "2027-10-23",
+     "to": "2027-10-26",
+     "daysOff": 4,
+     "holidays": [
+      "2027-10-26"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-10-25",
+      "2027-10-27",
+      "2027-10-28",
+      "2027-10-29"
+     ],
+     "from": "2027-10-23",
+     "to": "2027-11-01",
+     "daysOff": 10,
+     "holidays": [
+      "2027-10-26",
+      "2027-11-01"
+     ]
+    },
+    {
+     "leaveDays": 3,
+     "leave": [
+      "2027-10-27",
+      "2027-10-28",
+      "2027-10-29"
+     ],
+     "from": "2027-10-26",
+     "to": "2027-11-01",
+     "daysOff": 7,
+     "holidays": [
+      "2027-10-26",
+      "2027-11-01"
+     ]
+    },
+    {
+     "leaveDays": 2,
+     "leave": [
+      "2027-12-06",
+      "2027-12-07"
+     ],
+     "from": "2027-12-04",
+     "to": "2027-12-08",
+     "daysOff": 5,
+     "holidays": [
+      "2027-12-08"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-12-06",
+      "2027-12-07",
+      "2027-12-09",
+      "2027-12-10"
+     ],
+     "from": "2027-12-04",
+     "to": "2027-12-12",
+     "daysOff": 9,
+     "holidays": [
+      "2027-12-08"
+     ]
+    },
+    {
+     "leaveDays": 2,
+     "leave": [
+      "2027-12-09",
+      "2027-12-10"
+     ],
+     "from": "2027-12-08",
+     "to": "2027-12-12",
+     "daysOff": 5,
+     "holidays": [
+      "2027-12-08"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "FR",
+   "name": "France",
+   "workdays": "https://k7labs.dev/workdays/france-2027/",
+   "bridge": "https://k7labs.dev/bridge/france-2027/",
+   "workingDays": 254,
+   "holidaysOnWeekdays": 7,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 23
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "Jour de l'an",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Monday",
+     "name": "Easter Monday",
+     "localName": "Lundi de Pâques",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-01",
+     "weekday": "Saturday",
+     "name": "Labour Day",
+     "localName": "Fête du Travail",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-06",
+     "weekday": "Thursday",
+     "name": "Ascension Day",
+     "localName": "Ascension",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-08",
+     "weekday": "Saturday",
+     "name": "Victory Day",
+     "localName": "Victoire 1945",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-17",
+     "weekday": "Monday",
+     "name": "Whit Monday",
+     "localName": "Lundi de Pentecôte",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-07-14",
+     "weekday": "Wednesday",
+     "name": "National Day",
+     "localName": "Fête nationale",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-08-15",
+     "weekday": "Sunday",
+     "name": "Assumption Day",
+     "localName": "Assomption",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-11-01",
+     "weekday": "Monday",
+     "name": "All Saints' Day",
+     "localName": "Toussaint",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-11-11",
+     "weekday": "Thursday",
+     "name": "Armistice Day",
+     "localName": "Armistice 1918",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-12-25",
+     "weekday": "Saturday",
+     "name": "Christmas Day",
+     "localName": "Noël",
+     "onWeekend": true
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-03-27",
+     "to": "2027-03-29",
+     "daysOff": 3,
+     "holidays": [
+      "2027-03-29"
+     ]
+    },
+    {
+     "from": "2027-05-15",
+     "to": "2027-05-17",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-17"
+     ]
+    },
+    {
+     "from": "2027-10-30",
+     "to": "2027-11-01",
+     "daysOff": 3,
+     "holidays": [
+      "2027-11-01"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02"
+     ],
+     "from": "2027-03-27",
+     "to": "2027-04-04",
+     "daysOff": 9,
+     "holidays": [
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-03",
+      "2027-05-04",
+      "2027-05-05",
+      "2027-05-07"
+     ],
+     "from": "2027-05-01",
+     "to": "2027-05-09",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-07"
+     ],
+     "from": "2027-05-06",
+     "to": "2027-05-09",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-18",
+      "2027-05-19",
+      "2027-05-20",
+      "2027-05-21"
+     ],
+     "from": "2027-05-15",
+     "to": "2027-05-23",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-17"
+     ]
+    },
+    {
+     "leaveDays": 2,
+     "leave": [
+      "2027-07-12",
+      "2027-07-13"
+     ],
+     "from": "2027-07-10",
+     "to": "2027-07-14",
+     "daysOff": 5,
+     "holidays": [
+      "2027-07-14"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-07-12",
+      "2027-07-13",
+      "2027-07-15",
+      "2027-07-16"
+     ],
+     "from": "2027-07-10",
+     "to": "2027-07-18",
+     "daysOff": 9,
+     "holidays": [
+      "2027-07-14"
+     ]
+    },
+    {
+     "leaveDays": 2,
+     "leave": [
+      "2027-07-15",
+      "2027-07-16"
+     ],
+     "from": "2027-07-14",
+     "to": "2027-07-18",
+     "daysOff": 5,
+     "holidays": [
+      "2027-07-14"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-11-02",
+      "2027-11-03",
+      "2027-11-04",
+      "2027-11-05"
+     ],
+     "from": "2027-10-30",
+     "to": "2027-11-07",
+     "daysOff": 9,
+     "holidays": [
+      "2027-11-01"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-11-08",
+      "2027-11-09",
+      "2027-11-10",
+      "2027-11-12"
+     ],
+     "from": "2027-11-06",
+     "to": "2027-11-14",
+     "daysOff": 9,
+     "holidays": [
+      "2027-11-11"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-11-12"
+     ],
+     "from": "2027-11-11",
+     "to": "2027-11-14",
+     "daysOff": 4,
+     "holidays": [
+      "2027-11-11"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "BE",
+   "name": "Belgium",
+   "workdays": "https://k7labs.dev/workdays/belgium-2027/",
+   "bridge": "https://k7labs.dev/bridge/belgium-2027/",
+   "workingDays": 254,
+   "holidaysOnWeekdays": 7,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 23
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "Nieuwjaar",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Monday",
+     "name": "Easter Monday",
+     "localName": "Paasmaandag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-01",
+     "weekday": "Saturday",
+     "name": "Labour Day",
+     "localName": "Dag van de Arbeid",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-06",
+     "weekday": "Thursday",
+     "name": "Ascension Day",
+     "localName": "Onze-Lieve-Heer-Hemelvaart",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-17",
+     "weekday": "Monday",
+     "name": "Whit Monday",
+     "localName": "Pinkstermaandag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-07-21",
+     "weekday": "Wednesday",
+     "name": "National Day",
+     "localName": "Nationale feestdag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-08-15",
+     "weekday": "Sunday",
+     "name": "Assumption Day",
+     "localName": "Onze-Lieve-Vrouw-Hemelvaart",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-11-01",
+     "weekday": "Monday",
+     "name": "All Saints' Day",
+     "localName": "Allerheiligen",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-11-11",
+     "weekday": "Thursday",
+     "name": "Armistice Day",
+     "localName": "Wapenstilstand",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-12-25",
+     "weekday": "Saturday",
+     "name": "Christmas Day",
+     "localName": "Kerstmis",
+     "onWeekend": true
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-03-27",
+     "to": "2027-03-29",
+     "daysOff": 3,
+     "holidays": [
+      "2027-03-29"
+     ]
+    },
+    {
+     "from": "2027-05-15",
+     "to": "2027-05-17",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-17"
+     ]
+    },
+    {
+     "from": "2027-10-30",
+     "to": "2027-11-01",
+     "daysOff": 3,
+     "holidays": [
+      "2027-11-01"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02"
+     ],
+     "from": "2027-03-27",
+     "to": "2027-04-04",
+     "daysOff": 9,
+     "holidays": [
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-03",
+      "2027-05-04",
+      "2027-05-05",
+      "2027-05-07"
+     ],
+     "from": "2027-05-01",
+     "to": "2027-05-09",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-07"
+     ],
+     "from": "2027-05-06",
+     "to": "2027-05-09",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-18",
+      "2027-05-19",
+      "2027-05-20",
+      "2027-05-21"
+     ],
+     "from": "2027-05-15",
+     "to": "2027-05-23",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-17"
+     ]
+    },
+    {
+     "leaveDays": 2,
+     "leave": [
+      "2027-07-19",
+      "2027-07-20"
+     ],
+     "from": "2027-07-17",
+     "to": "2027-07-21",
+     "daysOff": 5,
+     "holidays": [
+      "2027-07-21"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-07-19",
+      "2027-07-20",
+      "2027-07-22",
+      "2027-07-23"
+     ],
+     "from": "2027-07-17",
+     "to": "2027-07-25",
+     "daysOff": 9,
+     "holidays": [
+      "2027-07-21"
+     ]
+    },
+    {
+     "leaveDays": 2,
+     "leave": [
+      "2027-07-22",
+      "2027-07-23"
+     ],
+     "from": "2027-07-21",
+     "to": "2027-07-25",
+     "daysOff": 5,
+     "holidays": [
+      "2027-07-21"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-11-02",
+      "2027-11-03",
+      "2027-11-04",
+      "2027-11-05"
+     ],
+     "from": "2027-10-30",
+     "to": "2027-11-07",
+     "daysOff": 9,
+     "holidays": [
+      "2027-11-01"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-11-08",
+      "2027-11-09",
+      "2027-11-10",
+      "2027-11-12"
+     ],
+     "from": "2027-11-06",
+     "to": "2027-11-14",
+     "daysOff": 9,
+     "holidays": [
+      "2027-11-11"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-11-12"
+     ],
+     "from": "2027-11-11",
+     "to": "2027-11-14",
+     "daysOff": 4,
+     "holidays": [
+      "2027-11-11"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "NL",
+   "name": "Netherlands",
+   "workdays": "https://k7labs.dev/workdays/netherlands-2027/",
+   "bridge": "https://k7labs.dev/bridge/netherlands-2027/",
+   "workingDays": 256,
+   "holidaysOnWeekdays": 5,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 23
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "Nieuwjaarsdag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-28",
+     "weekday": "Sunday",
+     "name": "Easter Sunday",
+     "localName": "Eerste paasdag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Monday",
+     "name": "Easter Monday",
+     "localName": "Tweede paasdag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-04-27",
+     "weekday": "Tuesday",
+     "name": "King's Day",
+     "localName": "Koningsdag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-06",
+     "weekday": "Thursday",
+     "name": "Ascension Day",
+     "localName": "Hemelvaartsdag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-16",
+     "weekday": "Sunday",
+     "name": "Whit Sunday",
+     "localName": "Eerste pinksterdag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-17",
+     "weekday": "Monday",
+     "name": "Whit Monday",
+     "localName": "Tweede pinksterdag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-12-25",
+     "weekday": "Saturday",
+     "name": "Christmas Day",
+     "localName": "Eerste kerstdag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-26",
+     "weekday": "Sunday",
+     "name": "Second Day of Christmas",
+     "localName": "Tweede kerstdag",
+     "onWeekend": true
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-03-27",
+     "to": "2027-03-29",
+     "daysOff": 3,
+     "holidays": [
+      "2027-03-29"
+     ]
+    },
+    {
+     "from": "2027-05-15",
+     "to": "2027-05-17",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-17"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02"
+     ],
+     "from": "2027-03-27",
+     "to": "2027-04-04",
+     "daysOff": 9,
+     "holidays": [
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-04-26"
+     ],
+     "from": "2027-04-24",
+     "to": "2027-04-27",
+     "daysOff": 4,
+     "holidays": [
+      "2027-04-27"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-04-26",
+      "2027-04-28",
+      "2027-04-29",
+      "2027-04-30"
+     ],
+     "from": "2027-04-24",
+     "to": "2027-05-02",
+     "daysOff": 9,
+     "holidays": [
+      "2027-04-27"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-03",
+      "2027-05-04",
+      "2027-05-05",
+      "2027-05-07"
+     ],
+     "from": "2027-05-01",
+     "to": "2027-05-09",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-07"
+     ],
+     "from": "2027-05-06",
+     "to": "2027-05-09",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-18",
+      "2027-05-19",
+      "2027-05-20",
+      "2027-05-21"
+     ],
+     "from": "2027-05-15",
+     "to": "2027-05-23",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-17"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "ES",
+   "name": "Spain",
+   "workdays": "https://k7labs.dev/workdays/spain-2027/",
+   "bridge": "https://k7labs.dev/bridge/spain-2027/",
+   "workingDays": 254,
+   "holidaysOnWeekdays": 7,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 21
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "Año Nuevo",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-01-06",
+     "weekday": "Wednesday",
+     "name": "Epiphany",
+     "localName": "Día de Reyes / Epifanía del Señor",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-26",
+     "weekday": "Friday",
+     "name": "Good Friday",
+     "localName": "Viernes Santo",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-01",
+     "weekday": "Saturday",
+     "name": "Labour Day",
+     "localName": "Fiesta del Trabajo",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-10-12",
+     "weekday": "Tuesday",
+     "name": "National Day",
+     "localName": "Fiesta Nacional de España",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-11-01",
+     "weekday": "Monday",
+     "name": "All Saints' Day",
+     "localName": "Todos los Santos",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-12-06",
+     "weekday": "Monday",
+     "name": "Constitution Day",
+     "localName": "Día de la Constitución",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-12-08",
+     "weekday": "Wednesday",
+     "name": "Immaculate Conception",
+     "localName": "Inmaculada Concepción",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-12-25",
+     "weekday": "Saturday",
+     "name": "Christmas Day",
+     "localName": "Navidad",
+     "onWeekend": true
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-03-26",
+     "to": "2027-03-28",
+     "daysOff": 3,
+     "holidays": [
+      "2027-03-26"
+     ]
+    },
+    {
+     "from": "2027-10-30",
+     "to": "2027-11-01",
+     "daysOff": 3,
+     "holidays": [
+      "2027-11-01"
+     ]
+    },
+    {
+     "from": "2027-12-04",
+     "to": "2027-12-06",
+     "daysOff": 3,
+     "holidays": [
+      "2027-12-06"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 2,
+     "leave": [
+      "2027-01-04",
+      "2027-01-05"
+     ],
+     "from": "2027-01-01",
+     "to": "2027-01-06",
+     "daysOff": 6,
+     "holidays": [
+      "2027-01-01",
+      "2027-01-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-01-04",
+      "2027-01-05",
+      "2027-01-07",
+      "2027-01-08"
+     ],
+     "from": "2027-01-01",
+     "to": "2027-01-10",
+     "daysOff": 10,
+     "holidays": [
+      "2027-01-01",
+      "2027-01-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-22",
+      "2027-03-23",
+      "2027-03-24",
+      "2027-03-25"
+     ],
+     "from": "2027-03-20",
+     "to": "2027-03-28",
+     "daysOff": 9,
+     "holidays": [
+      "2027-03-26"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-10-11"
+     ],
+     "from": "2027-10-09",
+     "to": "2027-10-12",
+     "daysOff": 4,
+     "holidays": [
+      "2027-10-12"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-10-11",
+      "2027-10-13",
+      "2027-10-14",
+      "2027-10-15"
+     ],
+     "from": "2027-10-09",
+     "to": "2027-10-17",
+     "daysOff": 9,
+     "holidays": [
+      "2027-10-12"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-11-02",
+      "2027-11-03",
+      "2027-11-04",
+      "2027-11-05"
+     ],
+     "from": "2027-10-30",
+     "to": "2027-11-07",
+     "daysOff": 9,
+     "holidays": [
+      "2027-11-01"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-12-07"
+     ],
+     "from": "2027-12-04",
+     "to": "2027-12-08",
+     "daysOff": 5,
+     "holidays": [
+      "2027-12-06",
+      "2027-12-08"
+     ]
+    },
+    {
+     "leaveDays": 3,
+     "leave": [
+      "2027-12-07",
+      "2027-12-09",
+      "2027-12-10"
+     ],
+     "from": "2027-12-04",
+     "to": "2027-12-12",
+     "daysOff": 9,
+     "holidays": [
+      "2027-12-06",
+      "2027-12-08"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "IT",
+   "name": "Italy",
+   "workdays": "https://k7labs.dev/workdays/italy-2027/",
+   "bridge": "https://k7labs.dev/bridge/italy-2027/",
+   "workingDays": 254,
+   "holidaysOnWeekdays": 7,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 22
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "Capodanno",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-01-06",
+     "weekday": "Wednesday",
+     "name": "Epiphany",
+     "localName": "Epifania",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-28",
+     "weekday": "Sunday",
+     "name": "Easter Sunday",
+     "localName": "Pasqua",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Monday",
+     "name": "Easter Monday",
+     "localName": "Lunedì dell'Angelo",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-04-25",
+     "weekday": "Sunday",
+     "name": "Liberation Day",
+     "localName": "Anniversario della Liberazione",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-01",
+     "weekday": "Saturday",
+     "name": "Labour Day",
+     "localName": "Festa del Lavoro",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-06-02",
+     "weekday": "Wednesday",
+     "name": "Republic Day",
+     "localName": "Festa della Repubblica",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-08-15",
+     "weekday": "Sunday",
+     "name": "Assumption Day",
+     "localName": "Assunzione (Ferragosto)",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-10-04",
+     "weekday": "Monday",
+     "name": "Saint Francis of Assisi, Patron Saint of Italy",
+     "localName": "San Francesco d'Assisi",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-11-01",
+     "weekday": "Monday",
+     "name": "All Saints' Day",
+     "localName": "Ognissanti",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-12-08",
+     "weekday": "Wednesday",
+     "name": "Immaculate Conception",
+     "localName": "Immacolata Concezione",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-12-25",
+     "weekday": "Saturday",
+     "name": "Christmas Day",
+     "localName": "Natale",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-26",
+     "weekday": "Sunday",
+     "name": "Saint Stephen's Day",
+     "localName": "Santo Stefano",
+     "onWeekend": true
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-03-27",
+     "to": "2027-03-29",
+     "daysOff": 3,
+     "holidays": [
+      "2027-03-29"
+     ]
+    },
+    {
+     "from": "2027-10-02",
+     "to": "2027-10-04",
+     "daysOff": 3,
+     "holidays": [
+      "2027-10-04"
+     ]
+    },
+    {
+     "from": "2027-10-30",
+     "to": "2027-11-01",
+     "daysOff": 3,
+     "holidays": [
+      "2027-11-01"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 2,
+     "leave": [
+      "2027-01-04",
+      "2027-01-05"
+     ],
+     "from": "2027-01-01",
+     "to": "2027-01-06",
+     "daysOff": 6,
+     "holidays": [
+      "2027-01-01",
+      "2027-01-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-01-04",
+      "2027-01-05",
+      "2027-01-07",
+      "2027-01-08"
+     ],
+     "from": "2027-01-01",
+     "to": "2027-01-10",
+     "daysOff": 10,
+     "holidays": [
+      "2027-01-01",
+      "2027-01-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02"
+     ],
+     "from": "2027-03-27",
+     "to": "2027-04-04",
+     "daysOff": 9,
+     "holidays": [
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 2,
+     "leave": [
+      "2027-05-31",
+      "2027-06-01"
+     ],
+     "from": "2027-05-29",
+     "to": "2027-06-02",
+     "daysOff": 5,
+     "holidays": [
+      "2027-06-02"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-31",
+      "2027-06-01",
+      "2027-06-03",
+      "2027-06-04"
+     ],
+     "from": "2027-05-29",
+     "to": "2027-06-06",
+     "daysOff": 9,
+     "holidays": [
+      "2027-06-02"
+     ]
+    },
+    {
+     "leaveDays": 2,
+     "leave": [
+      "2027-06-03",
+      "2027-06-04"
+     ],
+     "from": "2027-06-02",
+     "to": "2027-06-06",
+     "daysOff": 5,
+     "holidays": [
+      "2027-06-02"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-10-05",
+      "2027-10-06",
+      "2027-10-07",
+      "2027-10-08"
+     ],
+     "from": "2027-10-02",
+     "to": "2027-10-10",
+     "daysOff": 9,
+     "holidays": [
+      "2027-10-04"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-11-02",
+      "2027-11-03",
+      "2027-11-04",
+      "2027-11-05"
+     ],
+     "from": "2027-10-30",
+     "to": "2027-11-07",
+     "daysOff": 9,
+     "holidays": [
+      "2027-11-01"
+     ]
+    },
+    {
+     "leaveDays": 2,
+     "leave": [
+      "2027-12-06",
+      "2027-12-07"
+     ],
+     "from": "2027-12-04",
+     "to": "2027-12-08",
+     "daysOff": 5,
+     "holidays": [
+      "2027-12-08"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-12-06",
+      "2027-12-07",
+      "2027-12-09",
+      "2027-12-10"
+     ],
+     "from": "2027-12-04",
+     "to": "2027-12-12",
+     "daysOff": 9,
+     "holidays": [
+      "2027-12-08"
+     ]
+    },
+    {
+     "leaveDays": 2,
+     "leave": [
+      "2027-12-09",
+      "2027-12-10"
+     ],
+     "from": "2027-12-08",
+     "to": "2027-12-12",
+     "daysOff": 5,
+     "holidays": [
+      "2027-12-08"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "PL",
+   "name": "Poland",
+   "workdays": "https://k7labs.dev/workdays/poland-2027/",
+   "bridge": "https://k7labs.dev/bridge/poland-2027/",
+   "workingDays": 253,
+   "holidaysOnWeekdays": 8,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 22
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "Nowy Rok",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-01-06",
+     "weekday": "Wednesday",
+     "name": "Epiphany",
+     "localName": "Święto Trzech Króli",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-28",
+     "weekday": "Sunday",
+     "name": "Easter Sunday",
+     "localName": "Wielkanoc",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Monday",
+     "name": "Easter Monday",
+     "localName": "Poniedziałek Wielkanocny",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-01",
+     "weekday": "Saturday",
+     "name": "Labour Day",
+     "localName": "Święto Pracy",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-03",
+     "weekday": "Monday",
+     "name": "National Day of the Third of May",
+     "localName": "Święto Konstytucji 3 Maja",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-16",
+     "weekday": "Sunday",
+     "name": "Whit Sunday",
+     "localName": "Zielone Świątki",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-27",
+     "weekday": "Thursday",
+     "name": "Corpus Christi",
+     "localName": "Boże Ciało",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-08-15",
+     "weekday": "Sunday",
+     "name": "Assumption Day",
+     "localName": "Wniebowzięcie Najświętszej Maryi Panny",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-11-01",
+     "weekday": "Monday",
+     "name": "All Saints' Day",
+     "localName": "Wszystkich Świętych",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-11-11",
+     "weekday": "Thursday",
+     "name": "National Independence Day",
+     "localName": "Narodowe Święto Niepodległości",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-12-24",
+     "weekday": "Friday",
+     "name": "Christmas Eve",
+     "localName": "Wigilia Bożego Narodzenia",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-12-25",
+     "weekday": "Saturday",
+     "name": "Christmas Day",
+     "localName": "Boże Narodzenie",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-26",
+     "weekday": "Sunday",
+     "name": "Second Day of Christmas",
+     "localName": "Drugi dzień Bożego Narodzenia",
+     "onWeekend": true
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-03-27",
+     "to": "2027-03-29",
+     "daysOff": 3,
+     "holidays": [
+      "2027-03-29"
+     ]
+    },
+    {
+     "from": "2027-05-01",
+     "to": "2027-05-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-03"
+     ]
+    },
+    {
+     "from": "2027-10-30",
+     "to": "2027-11-01",
+     "daysOff": 3,
+     "holidays": [
+      "2027-11-01"
+     ]
+    },
+    {
+     "from": "2027-12-24",
+     "to": "2027-12-26",
+     "daysOff": 3,
+     "holidays": [
+      "2027-12-24"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 2,
+     "leave": [
+      "2027-01-04",
+      "2027-01-05"
+     ],
+     "from": "2027-01-01",
+     "to": "2027-01-06",
+     "daysOff": 6,
+     "holidays": [
+      "2027-01-01",
+      "2027-01-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-01-04",
+      "2027-01-05",
+      "2027-01-07",
+      "2027-01-08"
+     ],
+     "from": "2027-01-01",
+     "to": "2027-01-10",
+     "daysOff": 10,
+     "holidays": [
+      "2027-01-01",
+      "2027-01-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02"
+     ],
+     "from": "2027-03-27",
+     "to": "2027-04-04",
+     "daysOff": 9,
+     "holidays": [
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-04",
+      "2027-05-05",
+      "2027-05-06",
+      "2027-05-07"
+     ],
+     "from": "2027-05-01",
+     "to": "2027-05-09",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-03"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-24",
+      "2027-05-25",
+      "2027-05-26",
+      "2027-05-28"
+     ],
+     "from": "2027-05-22",
+     "to": "2027-05-30",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-27"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-28"
+     ],
+     "from": "2027-05-27",
+     "to": "2027-05-30",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-27"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-11-02",
+      "2027-11-03",
+      "2027-11-04",
+      "2027-11-05"
+     ],
+     "from": "2027-10-30",
+     "to": "2027-11-07",
+     "daysOff": 9,
+     "holidays": [
+      "2027-11-01"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-11-08",
+      "2027-11-09",
+      "2027-11-10",
+      "2027-11-12"
+     ],
+     "from": "2027-11-06",
+     "to": "2027-11-14",
+     "daysOff": 9,
+     "holidays": [
+      "2027-11-11"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-11-12"
+     ],
+     "from": "2027-11-11",
+     "to": "2027-11-14",
+     "daysOff": 4,
+     "holidays": [
+      "2027-11-11"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-12-20",
+      "2027-12-21",
+      "2027-12-22",
+      "2027-12-23"
+     ],
+     "from": "2027-12-18",
+     "to": "2027-12-26",
+     "daysOff": 9,
+     "holidays": [
+      "2027-12-24"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "DE-BW",
+   "name": "Germany: Baden-Württemberg",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "bridge": "https://k7labs.dev/bridge/germany-2027/baden-wuerttemberg/",
+   "workingDays": 253,
+   "holidaysOnWeekdays": 8,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 3,
+     "workingDays": 18
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 23
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "Neujahr",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-01-06",
+     "weekday": "Wednesday",
+     "name": "Epiphany",
+     "localName": "Heilige Drei Könige",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-26",
+     "weekday": "Friday",
+     "name": "Good Friday",
+     "localName": "Karfreitag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Monday",
+     "name": "Easter Monday",
+     "localName": "Ostermontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-01",
+     "weekday": "Saturday",
+     "name": "Labour Day",
+     "localName": "Tag der Arbeit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-06",
+     "weekday": "Thursday",
+     "name": "Ascension Day",
+     "localName": "Christi Himmelfahrt",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-17",
+     "weekday": "Monday",
+     "name": "Whit Monday",
+     "localName": "Pfingstmontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-27",
+     "weekday": "Thursday",
+     "name": "Corpus Christi",
+     "localName": "Fronleichnam",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-10-03",
+     "weekday": "Sunday",
+     "name": "German Unity Day",
+     "localName": "Tag der Deutschen Einheit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-11-01",
+     "weekday": "Monday",
+     "name": "All Saints' Day",
+     "localName": "Allerheiligen",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-12-25",
+     "weekday": "Saturday",
+     "name": "Christmas Day",
+     "localName": "Erster Weihnachtstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-26",
+     "weekday": "Sunday",
+     "name": "Second Day of Christmas",
+     "localName": "Zweiter Weihnachtstag",
+     "onWeekend": true
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-03-26",
+     "to": "2027-03-29",
+     "daysOff": 4,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "from": "2027-05-15",
+     "to": "2027-05-17",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-17"
+     ]
+    },
+    {
+     "from": "2027-10-30",
+     "to": "2027-11-01",
+     "daysOff": 3,
+     "holidays": [
+      "2027-11-01"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 2,
+     "leave": [
+      "2027-01-04",
+      "2027-01-05"
+     ],
+     "from": "2027-01-01",
+     "to": "2027-01-06",
+     "daysOff": 6,
+     "holidays": [
+      "2027-01-01",
+      "2027-01-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-01-04",
+      "2027-01-05",
+      "2027-01-07",
+      "2027-01-08"
+     ],
+     "from": "2027-01-01",
+     "to": "2027-01-10",
+     "daysOff": 10,
+     "holidays": [
+      "2027-01-01",
+      "2027-01-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-22",
+      "2027-03-23",
+      "2027-03-24",
+      "2027-03-25"
+     ],
+     "from": "2027-03-20",
+     "to": "2027-03-29",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02"
+     ],
+     "from": "2027-03-26",
+     "to": "2027-04-04",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-03",
+      "2027-05-04",
+      "2027-05-05",
+      "2027-05-07"
+     ],
+     "from": "2027-05-01",
+     "to": "2027-05-09",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-07"
+     ],
+     "from": "2027-05-06",
+     "to": "2027-05-09",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-18",
+      "2027-05-19",
+      "2027-05-20",
+      "2027-05-21"
+     ],
+     "from": "2027-05-15",
+     "to": "2027-05-23",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-17"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-24",
+      "2027-05-25",
+      "2027-05-26",
+      "2027-05-28"
+     ],
+     "from": "2027-05-22",
+     "to": "2027-05-30",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-27"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-28"
+     ],
+     "from": "2027-05-27",
+     "to": "2027-05-30",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-27"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-11-02",
+      "2027-11-03",
+      "2027-11-04",
+      "2027-11-05"
+     ],
+     "from": "2027-10-30",
+     "to": "2027-11-07",
+     "daysOff": 9,
+     "holidays": [
+      "2027-11-01"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "DE-BY",
+   "name": "Germany: Bayern",
+   "note": "Mariä Himmelfahrt (15. August) gilt nur in Gemeinden mit überwiegend katholischer Bevölkerung, das Augsburger Friedensfest (8. August) nur in Augsburg; beide fallen 2027 auf einen Sonntag.",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "bridge": "https://k7labs.dev/bridge/germany-2027/bayern/",
+   "workingDays": 253,
+   "holidaysOnWeekdays": 8,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 3,
+     "workingDays": 18
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 23
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "Neujahr",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-01-06",
+     "weekday": "Wednesday",
+     "name": "Epiphany",
+     "localName": "Heilige Drei Könige",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-26",
+     "weekday": "Friday",
+     "name": "Good Friday",
+     "localName": "Karfreitag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Monday",
+     "name": "Easter Monday",
+     "localName": "Ostermontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-01",
+     "weekday": "Saturday",
+     "name": "Labour Day",
+     "localName": "Tag der Arbeit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-06",
+     "weekday": "Thursday",
+     "name": "Ascension Day",
+     "localName": "Christi Himmelfahrt",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-17",
+     "weekday": "Monday",
+     "name": "Whit Monday",
+     "localName": "Pfingstmontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-27",
+     "weekday": "Thursday",
+     "name": "Corpus Christi",
+     "localName": "Fronleichnam",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-10-03",
+     "weekday": "Sunday",
+     "name": "German Unity Day",
+     "localName": "Tag der Deutschen Einheit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-11-01",
+     "weekday": "Monday",
+     "name": "All Saints' Day",
+     "localName": "Allerheiligen",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-12-25",
+     "weekday": "Saturday",
+     "name": "Christmas Day",
+     "localName": "Erster Weihnachtstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-26",
+     "weekday": "Sunday",
+     "name": "Second Day of Christmas",
+     "localName": "Zweiter Weihnachtstag",
+     "onWeekend": true
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-03-26",
+     "to": "2027-03-29",
+     "daysOff": 4,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "from": "2027-05-15",
+     "to": "2027-05-17",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-17"
+     ]
+    },
+    {
+     "from": "2027-10-30",
+     "to": "2027-11-01",
+     "daysOff": 3,
+     "holidays": [
+      "2027-11-01"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 2,
+     "leave": [
+      "2027-01-04",
+      "2027-01-05"
+     ],
+     "from": "2027-01-01",
+     "to": "2027-01-06",
+     "daysOff": 6,
+     "holidays": [
+      "2027-01-01",
+      "2027-01-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-01-04",
+      "2027-01-05",
+      "2027-01-07",
+      "2027-01-08"
+     ],
+     "from": "2027-01-01",
+     "to": "2027-01-10",
+     "daysOff": 10,
+     "holidays": [
+      "2027-01-01",
+      "2027-01-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-22",
+      "2027-03-23",
+      "2027-03-24",
+      "2027-03-25"
+     ],
+     "from": "2027-03-20",
+     "to": "2027-03-29",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02"
+     ],
+     "from": "2027-03-26",
+     "to": "2027-04-04",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-03",
+      "2027-05-04",
+      "2027-05-05",
+      "2027-05-07"
+     ],
+     "from": "2027-05-01",
+     "to": "2027-05-09",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-07"
+     ],
+     "from": "2027-05-06",
+     "to": "2027-05-09",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-18",
+      "2027-05-19",
+      "2027-05-20",
+      "2027-05-21"
+     ],
+     "from": "2027-05-15",
+     "to": "2027-05-23",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-17"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-24",
+      "2027-05-25",
+      "2027-05-26",
+      "2027-05-28"
+     ],
+     "from": "2027-05-22",
+     "to": "2027-05-30",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-27"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-28"
+     ],
+     "from": "2027-05-27",
+     "to": "2027-05-30",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-27"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-11-02",
+      "2027-11-03",
+      "2027-11-04",
+      "2027-11-05"
+     ],
+     "from": "2027-10-30",
+     "to": "2027-11-07",
+     "daysOff": 9,
+     "holidays": [
+      "2027-11-01"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "DE-BE",
+   "name": "Germany: Berlin",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "bridge": "https://k7labs.dev/bridge/germany-2027/berlin/",
+   "workingDays": 255,
+   "holidaysOnWeekdays": 6,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 3,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 23
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "Neujahr",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-08",
+     "weekday": "Monday",
+     "name": "Women's Day",
+     "localName": "Internationaler Frauentag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-26",
+     "weekday": "Friday",
+     "name": "Good Friday",
+     "localName": "Karfreitag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Monday",
+     "name": "Easter Monday",
+     "localName": "Ostermontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-01",
+     "weekday": "Saturday",
+     "name": "Labour Day",
+     "localName": "Tag der Arbeit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-06",
+     "weekday": "Thursday",
+     "name": "Ascension Day",
+     "localName": "Christi Himmelfahrt",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-17",
+     "weekday": "Monday",
+     "name": "Whit Monday",
+     "localName": "Pfingstmontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-10-03",
+     "weekday": "Sunday",
+     "name": "German Unity Day",
+     "localName": "Tag der Deutschen Einheit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-25",
+     "weekday": "Saturday",
+     "name": "Christmas Day",
+     "localName": "Erster Weihnachtstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-26",
+     "weekday": "Sunday",
+     "name": "Second Day of Christmas",
+     "localName": "Zweiter Weihnachtstag",
+     "onWeekend": true
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-03-06",
+     "to": "2027-03-08",
+     "daysOff": 3,
+     "holidays": [
+      "2027-03-08"
+     ]
+    },
+    {
+     "from": "2027-03-26",
+     "to": "2027-03-29",
+     "daysOff": 4,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "from": "2027-05-15",
+     "to": "2027-05-17",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-17"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-09",
+      "2027-03-10",
+      "2027-03-11",
+      "2027-03-12"
+     ],
+     "from": "2027-03-06",
+     "to": "2027-03-14",
+     "daysOff": 9,
+     "holidays": [
+      "2027-03-08"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-22",
+      "2027-03-23",
+      "2027-03-24",
+      "2027-03-25"
+     ],
+     "from": "2027-03-20",
+     "to": "2027-03-29",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02"
+     ],
+     "from": "2027-03-26",
+     "to": "2027-04-04",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-03",
+      "2027-05-04",
+      "2027-05-05",
+      "2027-05-07"
+     ],
+     "from": "2027-05-01",
+     "to": "2027-05-09",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-07"
+     ],
+     "from": "2027-05-06",
+     "to": "2027-05-09",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-18",
+      "2027-05-19",
+      "2027-05-20",
+      "2027-05-21"
+     ],
+     "from": "2027-05-15",
+     "to": "2027-05-23",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-17"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "DE-BB",
+   "name": "Germany: Brandenburg",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "bridge": "https://k7labs.dev/bridge/germany-2027/brandenburg/",
+   "workingDays": 256,
+   "holidaysOnWeekdays": 5,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 23
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "Neujahr",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-26",
+     "weekday": "Friday",
+     "name": "Good Friday",
+     "localName": "Karfreitag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-28",
+     "weekday": "Sunday",
+     "name": "Easter Sunday",
+     "localName": "Ostersonntag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Monday",
+     "name": "Easter Monday",
+     "localName": "Ostermontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-01",
+     "weekday": "Saturday",
+     "name": "Labour Day",
+     "localName": "Tag der Arbeit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-06",
+     "weekday": "Thursday",
+     "name": "Ascension Day",
+     "localName": "Christi Himmelfahrt",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-16",
+     "weekday": "Sunday",
+     "name": "Whit Sunday",
+     "localName": "Pfingstsonntag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-17",
+     "weekday": "Monday",
+     "name": "Whit Monday",
+     "localName": "Pfingstmontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-10-03",
+     "weekday": "Sunday",
+     "name": "German Unity Day",
+     "localName": "Tag der Deutschen Einheit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-10-31",
+     "weekday": "Sunday",
+     "name": "Reformation Day",
+     "localName": "Reformationstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-25",
+     "weekday": "Saturday",
+     "name": "Christmas Day",
+     "localName": "Erster Weihnachtstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-26",
+     "weekday": "Sunday",
+     "name": "Second Day of Christmas",
+     "localName": "Zweiter Weihnachtstag",
+     "onWeekend": true
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-03-26",
+     "to": "2027-03-29",
+     "daysOff": 4,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "from": "2027-05-15",
+     "to": "2027-05-17",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-17"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-22",
+      "2027-03-23",
+      "2027-03-24",
+      "2027-03-25"
+     ],
+     "from": "2027-03-20",
+     "to": "2027-03-29",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02"
+     ],
+     "from": "2027-03-26",
+     "to": "2027-04-04",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-03",
+      "2027-05-04",
+      "2027-05-05",
+      "2027-05-07"
+     ],
+     "from": "2027-05-01",
+     "to": "2027-05-09",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-07"
+     ],
+     "from": "2027-05-06",
+     "to": "2027-05-09",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-18",
+      "2027-05-19",
+      "2027-05-20",
+      "2027-05-21"
+     ],
+     "from": "2027-05-15",
+     "to": "2027-05-23",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-17"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "DE-HB",
+   "name": "Germany: Bremen",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "bridge": "https://k7labs.dev/bridge/germany-2027/bremen/",
+   "workingDays": 256,
+   "holidaysOnWeekdays": 5,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 23
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "Neujahr",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-26",
+     "weekday": "Friday",
+     "name": "Good Friday",
+     "localName": "Karfreitag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Monday",
+     "name": "Easter Monday",
+     "localName": "Ostermontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-01",
+     "weekday": "Saturday",
+     "name": "Labour Day",
+     "localName": "Tag der Arbeit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-06",
+     "weekday": "Thursday",
+     "name": "Ascension Day",
+     "localName": "Christi Himmelfahrt",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-17",
+     "weekday": "Monday",
+     "name": "Whit Monday",
+     "localName": "Pfingstmontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-10-03",
+     "weekday": "Sunday",
+     "name": "German Unity Day",
+     "localName": "Tag der Deutschen Einheit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-10-31",
+     "weekday": "Sunday",
+     "name": "Reformation Day",
+     "localName": "Reformationstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-25",
+     "weekday": "Saturday",
+     "name": "Christmas Day",
+     "localName": "Erster Weihnachtstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-26",
+     "weekday": "Sunday",
+     "name": "Second Day of Christmas",
+     "localName": "Zweiter Weihnachtstag",
+     "onWeekend": true
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-03-26",
+     "to": "2027-03-29",
+     "daysOff": 4,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "from": "2027-05-15",
+     "to": "2027-05-17",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-17"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-22",
+      "2027-03-23",
+      "2027-03-24",
+      "2027-03-25"
+     ],
+     "from": "2027-03-20",
+     "to": "2027-03-29",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02"
+     ],
+     "from": "2027-03-26",
+     "to": "2027-04-04",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-03",
+      "2027-05-04",
+      "2027-05-05",
+      "2027-05-07"
+     ],
+     "from": "2027-05-01",
+     "to": "2027-05-09",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-07"
+     ],
+     "from": "2027-05-06",
+     "to": "2027-05-09",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-18",
+      "2027-05-19",
+      "2027-05-20",
+      "2027-05-21"
+     ],
+     "from": "2027-05-15",
+     "to": "2027-05-23",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-17"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "DE-HH",
+   "name": "Germany: Hamburg",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "bridge": "https://k7labs.dev/bridge/germany-2027/hamburg/",
+   "workingDays": 256,
+   "holidaysOnWeekdays": 5,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 23
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "Neujahr",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-26",
+     "weekday": "Friday",
+     "name": "Good Friday",
+     "localName": "Karfreitag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Monday",
+     "name": "Easter Monday",
+     "localName": "Ostermontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-01",
+     "weekday": "Saturday",
+     "name": "Labour Day",
+     "localName": "Tag der Arbeit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-06",
+     "weekday": "Thursday",
+     "name": "Ascension Day",
+     "localName": "Christi Himmelfahrt",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-17",
+     "weekday": "Monday",
+     "name": "Whit Monday",
+     "localName": "Pfingstmontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-10-03",
+     "weekday": "Sunday",
+     "name": "German Unity Day",
+     "localName": "Tag der Deutschen Einheit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-10-31",
+     "weekday": "Sunday",
+     "name": "Reformation Day",
+     "localName": "Reformationstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-25",
+     "weekday": "Saturday",
+     "name": "Christmas Day",
+     "localName": "Erster Weihnachtstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-26",
+     "weekday": "Sunday",
+     "name": "Second Day of Christmas",
+     "localName": "Zweiter Weihnachtstag",
+     "onWeekend": true
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-03-26",
+     "to": "2027-03-29",
+     "daysOff": 4,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "from": "2027-05-15",
+     "to": "2027-05-17",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-17"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-22",
+      "2027-03-23",
+      "2027-03-24",
+      "2027-03-25"
+     ],
+     "from": "2027-03-20",
+     "to": "2027-03-29",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02"
+     ],
+     "from": "2027-03-26",
+     "to": "2027-04-04",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-03",
+      "2027-05-04",
+      "2027-05-05",
+      "2027-05-07"
+     ],
+     "from": "2027-05-01",
+     "to": "2027-05-09",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-07"
+     ],
+     "from": "2027-05-06",
+     "to": "2027-05-09",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-18",
+      "2027-05-19",
+      "2027-05-20",
+      "2027-05-21"
+     ],
+     "from": "2027-05-15",
+     "to": "2027-05-23",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-17"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "DE-HE",
+   "name": "Germany: Hessen",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "bridge": "https://k7labs.dev/bridge/germany-2027/hessen/",
+   "workingDays": 255,
+   "holidaysOnWeekdays": 6,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 3,
+     "workingDays": 18
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 23
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "Neujahr",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-26",
+     "weekday": "Friday",
+     "name": "Good Friday",
+     "localName": "Karfreitag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Monday",
+     "name": "Easter Monday",
+     "localName": "Ostermontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-01",
+     "weekday": "Saturday",
+     "name": "Labour Day",
+     "localName": "Tag der Arbeit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-06",
+     "weekday": "Thursday",
+     "name": "Ascension Day",
+     "localName": "Christi Himmelfahrt",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-17",
+     "weekday": "Monday",
+     "name": "Whit Monday",
+     "localName": "Pfingstmontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-27",
+     "weekday": "Thursday",
+     "name": "Corpus Christi",
+     "localName": "Fronleichnam",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-10-03",
+     "weekday": "Sunday",
+     "name": "German Unity Day",
+     "localName": "Tag der Deutschen Einheit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-25",
+     "weekday": "Saturday",
+     "name": "Christmas Day",
+     "localName": "Erster Weihnachtstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-26",
+     "weekday": "Sunday",
+     "name": "Second Day of Christmas",
+     "localName": "Zweiter Weihnachtstag",
+     "onWeekend": true
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-03-26",
+     "to": "2027-03-29",
+     "daysOff": 4,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "from": "2027-05-15",
+     "to": "2027-05-17",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-17"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-22",
+      "2027-03-23",
+      "2027-03-24",
+      "2027-03-25"
+     ],
+     "from": "2027-03-20",
+     "to": "2027-03-29",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02"
+     ],
+     "from": "2027-03-26",
+     "to": "2027-04-04",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-03",
+      "2027-05-04",
+      "2027-05-05",
+      "2027-05-07"
+     ],
+     "from": "2027-05-01",
+     "to": "2027-05-09",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-07"
+     ],
+     "from": "2027-05-06",
+     "to": "2027-05-09",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-18",
+      "2027-05-19",
+      "2027-05-20",
+      "2027-05-21"
+     ],
+     "from": "2027-05-15",
+     "to": "2027-05-23",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-17"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-24",
+      "2027-05-25",
+      "2027-05-26",
+      "2027-05-28"
+     ],
+     "from": "2027-05-22",
+     "to": "2027-05-30",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-27"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-28"
+     ],
+     "from": "2027-05-27",
+     "to": "2027-05-30",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-27"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "DE-MV",
+   "name": "Germany: Mecklenburg-Vorpommern",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "bridge": "https://k7labs.dev/bridge/germany-2027/mecklenburg-vorpommern/",
+   "workingDays": 255,
+   "holidaysOnWeekdays": 6,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 3,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 23
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "Neujahr",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-08",
+     "weekday": "Monday",
+     "name": "Women's Day",
+     "localName": "Internationaler Frauentag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-26",
+     "weekday": "Friday",
+     "name": "Good Friday",
+     "localName": "Karfreitag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Monday",
+     "name": "Easter Monday",
+     "localName": "Ostermontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-01",
+     "weekday": "Saturday",
+     "name": "Labour Day",
+     "localName": "Tag der Arbeit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-06",
+     "weekday": "Thursday",
+     "name": "Ascension Day",
+     "localName": "Christi Himmelfahrt",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-17",
+     "weekday": "Monday",
+     "name": "Whit Monday",
+     "localName": "Pfingstmontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-10-03",
+     "weekday": "Sunday",
+     "name": "German Unity Day",
+     "localName": "Tag der Deutschen Einheit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-10-31",
+     "weekday": "Sunday",
+     "name": "Reformation Day",
+     "localName": "Reformationstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-25",
+     "weekday": "Saturday",
+     "name": "Christmas Day",
+     "localName": "Erster Weihnachtstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-26",
+     "weekday": "Sunday",
+     "name": "Second Day of Christmas",
+     "localName": "Zweiter Weihnachtstag",
+     "onWeekend": true
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-03-06",
+     "to": "2027-03-08",
+     "daysOff": 3,
+     "holidays": [
+      "2027-03-08"
+     ]
+    },
+    {
+     "from": "2027-03-26",
+     "to": "2027-03-29",
+     "daysOff": 4,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "from": "2027-05-15",
+     "to": "2027-05-17",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-17"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-09",
+      "2027-03-10",
+      "2027-03-11",
+      "2027-03-12"
+     ],
+     "from": "2027-03-06",
+     "to": "2027-03-14",
+     "daysOff": 9,
+     "holidays": [
+      "2027-03-08"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-22",
+      "2027-03-23",
+      "2027-03-24",
+      "2027-03-25"
+     ],
+     "from": "2027-03-20",
+     "to": "2027-03-29",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02"
+     ],
+     "from": "2027-03-26",
+     "to": "2027-04-04",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-03",
+      "2027-05-04",
+      "2027-05-05",
+      "2027-05-07"
+     ],
+     "from": "2027-05-01",
+     "to": "2027-05-09",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-07"
+     ],
+     "from": "2027-05-06",
+     "to": "2027-05-09",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-18",
+      "2027-05-19",
+      "2027-05-20",
+      "2027-05-21"
+     ],
+     "from": "2027-05-15",
+     "to": "2027-05-23",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-17"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "DE-NI",
+   "name": "Germany: Niedersachsen",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "bridge": "https://k7labs.dev/bridge/germany-2027/niedersachsen/",
+   "workingDays": 256,
+   "holidaysOnWeekdays": 5,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 23
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "Neujahr",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-26",
+     "weekday": "Friday",
+     "name": "Good Friday",
+     "localName": "Karfreitag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Monday",
+     "name": "Easter Monday",
+     "localName": "Ostermontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-01",
+     "weekday": "Saturday",
+     "name": "Labour Day",
+     "localName": "Tag der Arbeit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-06",
+     "weekday": "Thursday",
+     "name": "Ascension Day",
+     "localName": "Christi Himmelfahrt",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-17",
+     "weekday": "Monday",
+     "name": "Whit Monday",
+     "localName": "Pfingstmontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-10-03",
+     "weekday": "Sunday",
+     "name": "German Unity Day",
+     "localName": "Tag der Deutschen Einheit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-10-31",
+     "weekday": "Sunday",
+     "name": "Reformation Day",
+     "localName": "Reformationstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-25",
+     "weekday": "Saturday",
+     "name": "Christmas Day",
+     "localName": "Erster Weihnachtstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-26",
+     "weekday": "Sunday",
+     "name": "Second Day of Christmas",
+     "localName": "Zweiter Weihnachtstag",
+     "onWeekend": true
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-03-26",
+     "to": "2027-03-29",
+     "daysOff": 4,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "from": "2027-05-15",
+     "to": "2027-05-17",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-17"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-22",
+      "2027-03-23",
+      "2027-03-24",
+      "2027-03-25"
+     ],
+     "from": "2027-03-20",
+     "to": "2027-03-29",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02"
+     ],
+     "from": "2027-03-26",
+     "to": "2027-04-04",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-03",
+      "2027-05-04",
+      "2027-05-05",
+      "2027-05-07"
+     ],
+     "from": "2027-05-01",
+     "to": "2027-05-09",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-07"
+     ],
+     "from": "2027-05-06",
+     "to": "2027-05-09",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-18",
+      "2027-05-19",
+      "2027-05-20",
+      "2027-05-21"
+     ],
+     "from": "2027-05-15",
+     "to": "2027-05-23",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-17"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "DE-NW",
+   "name": "Germany: Nordrhein-Westfalen",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "bridge": "https://k7labs.dev/bridge/germany-2027/nordrhein-westfalen/",
+   "workingDays": 254,
+   "holidaysOnWeekdays": 7,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 3,
+     "workingDays": 18
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 23
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "Neujahr",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-26",
+     "weekday": "Friday",
+     "name": "Good Friday",
+     "localName": "Karfreitag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Monday",
+     "name": "Easter Monday",
+     "localName": "Ostermontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-01",
+     "weekday": "Saturday",
+     "name": "Labour Day",
+     "localName": "Tag der Arbeit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-06",
+     "weekday": "Thursday",
+     "name": "Ascension Day",
+     "localName": "Christi Himmelfahrt",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-17",
+     "weekday": "Monday",
+     "name": "Whit Monday",
+     "localName": "Pfingstmontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-27",
+     "weekday": "Thursday",
+     "name": "Corpus Christi",
+     "localName": "Fronleichnam",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-10-03",
+     "weekday": "Sunday",
+     "name": "German Unity Day",
+     "localName": "Tag der Deutschen Einheit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-11-01",
+     "weekday": "Monday",
+     "name": "All Saints' Day",
+     "localName": "Allerheiligen",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-12-25",
+     "weekday": "Saturday",
+     "name": "Christmas Day",
+     "localName": "Erster Weihnachtstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-26",
+     "weekday": "Sunday",
+     "name": "Second Day of Christmas",
+     "localName": "Zweiter Weihnachtstag",
+     "onWeekend": true
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-03-26",
+     "to": "2027-03-29",
+     "daysOff": 4,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "from": "2027-05-15",
+     "to": "2027-05-17",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-17"
+     ]
+    },
+    {
+     "from": "2027-10-30",
+     "to": "2027-11-01",
+     "daysOff": 3,
+     "holidays": [
+      "2027-11-01"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-22",
+      "2027-03-23",
+      "2027-03-24",
+      "2027-03-25"
+     ],
+     "from": "2027-03-20",
+     "to": "2027-03-29",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02"
+     ],
+     "from": "2027-03-26",
+     "to": "2027-04-04",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-03",
+      "2027-05-04",
+      "2027-05-05",
+      "2027-05-07"
+     ],
+     "from": "2027-05-01",
+     "to": "2027-05-09",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-07"
+     ],
+     "from": "2027-05-06",
+     "to": "2027-05-09",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-18",
+      "2027-05-19",
+      "2027-05-20",
+      "2027-05-21"
+     ],
+     "from": "2027-05-15",
+     "to": "2027-05-23",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-17"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-24",
+      "2027-05-25",
+      "2027-05-26",
+      "2027-05-28"
+     ],
+     "from": "2027-05-22",
+     "to": "2027-05-30",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-27"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-28"
+     ],
+     "from": "2027-05-27",
+     "to": "2027-05-30",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-27"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-11-02",
+      "2027-11-03",
+      "2027-11-04",
+      "2027-11-05"
+     ],
+     "from": "2027-10-30",
+     "to": "2027-11-07",
+     "daysOff": 9,
+     "holidays": [
+      "2027-11-01"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "DE-RP",
+   "name": "Germany: Rheinland-Pfalz",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "bridge": "https://k7labs.dev/bridge/germany-2027/rheinland-pfalz/",
+   "workingDays": 254,
+   "holidaysOnWeekdays": 7,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 3,
+     "workingDays": 18
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 23
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "Neujahr",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-26",
+     "weekday": "Friday",
+     "name": "Good Friday",
+     "localName": "Karfreitag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Monday",
+     "name": "Easter Monday",
+     "localName": "Ostermontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-01",
+     "weekday": "Saturday",
+     "name": "Labour Day",
+     "localName": "Tag der Arbeit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-06",
+     "weekday": "Thursday",
+     "name": "Ascension Day",
+     "localName": "Christi Himmelfahrt",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-17",
+     "weekday": "Monday",
+     "name": "Whit Monday",
+     "localName": "Pfingstmontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-27",
+     "weekday": "Thursday",
+     "name": "Corpus Christi",
+     "localName": "Fronleichnam",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-10-03",
+     "weekday": "Sunday",
+     "name": "German Unity Day",
+     "localName": "Tag der Deutschen Einheit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-11-01",
+     "weekday": "Monday",
+     "name": "All Saints' Day",
+     "localName": "Allerheiligen",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-12-25",
+     "weekday": "Saturday",
+     "name": "Christmas Day",
+     "localName": "Erster Weihnachtstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-26",
+     "weekday": "Sunday",
+     "name": "Second Day of Christmas",
+     "localName": "Zweiter Weihnachtstag",
+     "onWeekend": true
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-03-26",
+     "to": "2027-03-29",
+     "daysOff": 4,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "from": "2027-05-15",
+     "to": "2027-05-17",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-17"
+     ]
+    },
+    {
+     "from": "2027-10-30",
+     "to": "2027-11-01",
+     "daysOff": 3,
+     "holidays": [
+      "2027-11-01"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-22",
+      "2027-03-23",
+      "2027-03-24",
+      "2027-03-25"
+     ],
+     "from": "2027-03-20",
+     "to": "2027-03-29",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02"
+     ],
+     "from": "2027-03-26",
+     "to": "2027-04-04",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-03",
+      "2027-05-04",
+      "2027-05-05",
+      "2027-05-07"
+     ],
+     "from": "2027-05-01",
+     "to": "2027-05-09",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-07"
+     ],
+     "from": "2027-05-06",
+     "to": "2027-05-09",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-18",
+      "2027-05-19",
+      "2027-05-20",
+      "2027-05-21"
+     ],
+     "from": "2027-05-15",
+     "to": "2027-05-23",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-17"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-24",
+      "2027-05-25",
+      "2027-05-26",
+      "2027-05-28"
+     ],
+     "from": "2027-05-22",
+     "to": "2027-05-30",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-27"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-28"
+     ],
+     "from": "2027-05-27",
+     "to": "2027-05-30",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-27"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-11-02",
+      "2027-11-03",
+      "2027-11-04",
+      "2027-11-05"
+     ],
+     "from": "2027-10-30",
+     "to": "2027-11-07",
+     "daysOff": 9,
+     "holidays": [
+      "2027-11-01"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "DE-SL",
+   "name": "Germany: Saarland",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "bridge": "https://k7labs.dev/bridge/germany-2027/saarland/",
+   "workingDays": 254,
+   "holidaysOnWeekdays": 7,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 3,
+     "workingDays": 18
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 23
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "Neujahr",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-26",
+     "weekday": "Friday",
+     "name": "Good Friday",
+     "localName": "Karfreitag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Monday",
+     "name": "Easter Monday",
+     "localName": "Ostermontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-01",
+     "weekday": "Saturday",
+     "name": "Labour Day",
+     "localName": "Tag der Arbeit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-06",
+     "weekday": "Thursday",
+     "name": "Ascension Day",
+     "localName": "Christi Himmelfahrt",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-17",
+     "weekday": "Monday",
+     "name": "Whit Monday",
+     "localName": "Pfingstmontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-27",
+     "weekday": "Thursday",
+     "name": "Corpus Christi",
+     "localName": "Fronleichnam",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-08-15",
+     "weekday": "Sunday",
+     "name": "Assumption Day",
+     "localName": "Mariä Himmelfahrt",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-10-03",
+     "weekday": "Sunday",
+     "name": "German Unity Day",
+     "localName": "Tag der Deutschen Einheit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-11-01",
+     "weekday": "Monday",
+     "name": "All Saints' Day",
+     "localName": "Allerheiligen",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-12-25",
+     "weekday": "Saturday",
+     "name": "Christmas Day",
+     "localName": "Erster Weihnachtstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-26",
+     "weekday": "Sunday",
+     "name": "Second Day of Christmas",
+     "localName": "Zweiter Weihnachtstag",
+     "onWeekend": true
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-03-26",
+     "to": "2027-03-29",
+     "daysOff": 4,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "from": "2027-05-15",
+     "to": "2027-05-17",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-17"
+     ]
+    },
+    {
+     "from": "2027-10-30",
+     "to": "2027-11-01",
+     "daysOff": 3,
+     "holidays": [
+      "2027-11-01"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-22",
+      "2027-03-23",
+      "2027-03-24",
+      "2027-03-25"
+     ],
+     "from": "2027-03-20",
+     "to": "2027-03-29",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02"
+     ],
+     "from": "2027-03-26",
+     "to": "2027-04-04",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-03",
+      "2027-05-04",
+      "2027-05-05",
+      "2027-05-07"
+     ],
+     "from": "2027-05-01",
+     "to": "2027-05-09",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-07"
+     ],
+     "from": "2027-05-06",
+     "to": "2027-05-09",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-18",
+      "2027-05-19",
+      "2027-05-20",
+      "2027-05-21"
+     ],
+     "from": "2027-05-15",
+     "to": "2027-05-23",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-17"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-24",
+      "2027-05-25",
+      "2027-05-26",
+      "2027-05-28"
+     ],
+     "from": "2027-05-22",
+     "to": "2027-05-30",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-27"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-28"
+     ],
+     "from": "2027-05-27",
+     "to": "2027-05-30",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-27"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-11-02",
+      "2027-11-03",
+      "2027-11-04",
+      "2027-11-05"
+     ],
+     "from": "2027-10-30",
+     "to": "2027-11-07",
+     "daysOff": 9,
+     "holidays": [
+      "2027-11-01"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "DE-SN",
+   "name": "Germany: Sachsen",
+   "note": "Fronleichnam (27. Mai) ist nur in einigen Gemeinden im Raum Bautzen und Kamenz Feiertag und hier nicht berücksichtigt.",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "bridge": "https://k7labs.dev/bridge/germany-2027/sachsen/",
+   "workingDays": 255,
+   "holidaysOnWeekdays": 6,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 23
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "Neujahr",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-26",
+     "weekday": "Friday",
+     "name": "Good Friday",
+     "localName": "Karfreitag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Monday",
+     "name": "Easter Monday",
+     "localName": "Ostermontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-01",
+     "weekday": "Saturday",
+     "name": "Labour Day",
+     "localName": "Tag der Arbeit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-06",
+     "weekday": "Thursday",
+     "name": "Ascension Day",
+     "localName": "Christi Himmelfahrt",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-17",
+     "weekday": "Monday",
+     "name": "Whit Monday",
+     "localName": "Pfingstmontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-10-03",
+     "weekday": "Sunday",
+     "name": "German Unity Day",
+     "localName": "Tag der Deutschen Einheit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-10-31",
+     "weekday": "Sunday",
+     "name": "Reformation Day",
+     "localName": "Reformationstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-11-17",
+     "weekday": "Wednesday",
+     "name": "Repentance and Prayer Day",
+     "localName": "Buß- und Bettag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-12-25",
+     "weekday": "Saturday",
+     "name": "Christmas Day",
+     "localName": "Erster Weihnachtstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-26",
+     "weekday": "Sunday",
+     "name": "Second Day of Christmas",
+     "localName": "Zweiter Weihnachtstag",
+     "onWeekend": true
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-03-26",
+     "to": "2027-03-29",
+     "daysOff": 4,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "from": "2027-05-15",
+     "to": "2027-05-17",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-17"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-22",
+      "2027-03-23",
+      "2027-03-24",
+      "2027-03-25"
+     ],
+     "from": "2027-03-20",
+     "to": "2027-03-29",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02"
+     ],
+     "from": "2027-03-26",
+     "to": "2027-04-04",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-03",
+      "2027-05-04",
+      "2027-05-05",
+      "2027-05-07"
+     ],
+     "from": "2027-05-01",
+     "to": "2027-05-09",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-07"
+     ],
+     "from": "2027-05-06",
+     "to": "2027-05-09",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-18",
+      "2027-05-19",
+      "2027-05-20",
+      "2027-05-21"
+     ],
+     "from": "2027-05-15",
+     "to": "2027-05-23",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-17"
+     ]
+    },
+    {
+     "leaveDays": 2,
+     "leave": [
+      "2027-11-15",
+      "2027-11-16"
+     ],
+     "from": "2027-11-13",
+     "to": "2027-11-17",
+     "daysOff": 5,
+     "holidays": [
+      "2027-11-17"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-11-15",
+      "2027-11-16",
+      "2027-11-18",
+      "2027-11-19"
+     ],
+     "from": "2027-11-13",
+     "to": "2027-11-21",
+     "daysOff": 9,
+     "holidays": [
+      "2027-11-17"
+     ]
+    },
+    {
+     "leaveDays": 2,
+     "leave": [
+      "2027-11-18",
+      "2027-11-19"
+     ],
+     "from": "2027-11-17",
+     "to": "2027-11-21",
+     "daysOff": 5,
+     "holidays": [
+      "2027-11-17"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "DE-ST",
+   "name": "Germany: Sachsen-Anhalt",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "bridge": "https://k7labs.dev/bridge/germany-2027/sachsen-anhalt/",
+   "workingDays": 255,
+   "holidaysOnWeekdays": 6,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 23
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "Neujahr",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-01-06",
+     "weekday": "Wednesday",
+     "name": "Epiphany",
+     "localName": "Heilige Drei Könige",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-26",
+     "weekday": "Friday",
+     "name": "Good Friday",
+     "localName": "Karfreitag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Monday",
+     "name": "Easter Monday",
+     "localName": "Ostermontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-01",
+     "weekday": "Saturday",
+     "name": "Labour Day",
+     "localName": "Tag der Arbeit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-06",
+     "weekday": "Thursday",
+     "name": "Ascension Day",
+     "localName": "Christi Himmelfahrt",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-17",
+     "weekday": "Monday",
+     "name": "Whit Monday",
+     "localName": "Pfingstmontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-10-03",
+     "weekday": "Sunday",
+     "name": "German Unity Day",
+     "localName": "Tag der Deutschen Einheit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-10-31",
+     "weekday": "Sunday",
+     "name": "Reformation Day",
+     "localName": "Reformationstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-25",
+     "weekday": "Saturday",
+     "name": "Christmas Day",
+     "localName": "Erster Weihnachtstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-26",
+     "weekday": "Sunday",
+     "name": "Second Day of Christmas",
+     "localName": "Zweiter Weihnachtstag",
+     "onWeekend": true
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-03-26",
+     "to": "2027-03-29",
+     "daysOff": 4,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "from": "2027-05-15",
+     "to": "2027-05-17",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-17"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 2,
+     "leave": [
+      "2027-01-04",
+      "2027-01-05"
+     ],
+     "from": "2027-01-01",
+     "to": "2027-01-06",
+     "daysOff": 6,
+     "holidays": [
+      "2027-01-01",
+      "2027-01-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-01-04",
+      "2027-01-05",
+      "2027-01-07",
+      "2027-01-08"
+     ],
+     "from": "2027-01-01",
+     "to": "2027-01-10",
+     "daysOff": 10,
+     "holidays": [
+      "2027-01-01",
+      "2027-01-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-22",
+      "2027-03-23",
+      "2027-03-24",
+      "2027-03-25"
+     ],
+     "from": "2027-03-20",
+     "to": "2027-03-29",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02"
+     ],
+     "from": "2027-03-26",
+     "to": "2027-04-04",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-03",
+      "2027-05-04",
+      "2027-05-05",
+      "2027-05-07"
+     ],
+     "from": "2027-05-01",
+     "to": "2027-05-09",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-07"
+     ],
+     "from": "2027-05-06",
+     "to": "2027-05-09",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-18",
+      "2027-05-19",
+      "2027-05-20",
+      "2027-05-21"
+     ],
+     "from": "2027-05-15",
+     "to": "2027-05-23",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-17"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "DE-SH",
+   "name": "Germany: Schleswig-Holstein",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "bridge": "https://k7labs.dev/bridge/germany-2027/schleswig-holstein/",
+   "workingDays": 256,
+   "holidaysOnWeekdays": 5,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 23
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "Neujahr",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-26",
+     "weekday": "Friday",
+     "name": "Good Friday",
+     "localName": "Karfreitag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Monday",
+     "name": "Easter Monday",
+     "localName": "Ostermontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-01",
+     "weekday": "Saturday",
+     "name": "Labour Day",
+     "localName": "Tag der Arbeit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-06",
+     "weekday": "Thursday",
+     "name": "Ascension Day",
+     "localName": "Christi Himmelfahrt",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-17",
+     "weekday": "Monday",
+     "name": "Whit Monday",
+     "localName": "Pfingstmontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-10-03",
+     "weekday": "Sunday",
+     "name": "German Unity Day",
+     "localName": "Tag der Deutschen Einheit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-10-31",
+     "weekday": "Sunday",
+     "name": "Reformation Day",
+     "localName": "Reformationstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-25",
+     "weekday": "Saturday",
+     "name": "Christmas Day",
+     "localName": "Erster Weihnachtstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-26",
+     "weekday": "Sunday",
+     "name": "Second Day of Christmas",
+     "localName": "Zweiter Weihnachtstag",
+     "onWeekend": true
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-03-26",
+     "to": "2027-03-29",
+     "daysOff": 4,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "from": "2027-05-15",
+     "to": "2027-05-17",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-17"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-22",
+      "2027-03-23",
+      "2027-03-24",
+      "2027-03-25"
+     ],
+     "from": "2027-03-20",
+     "to": "2027-03-29",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02"
+     ],
+     "from": "2027-03-26",
+     "to": "2027-04-04",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-03",
+      "2027-05-04",
+      "2027-05-05",
+      "2027-05-07"
+     ],
+     "from": "2027-05-01",
+     "to": "2027-05-09",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-07"
+     ],
+     "from": "2027-05-06",
+     "to": "2027-05-09",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-18",
+      "2027-05-19",
+      "2027-05-20",
+      "2027-05-21"
+     ],
+     "from": "2027-05-15",
+     "to": "2027-05-23",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-17"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "DE-TH",
+   "name": "Germany: Thüringen",
+   "note": "Fronleichnam (27. Mai) ist nur in Gemeinden mit überwiegend katholischer Bevölkerung im Eichsfeld Feiertag und hier nicht berücksichtigt.",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "bridge": "https://k7labs.dev/bridge/germany-2027/thueringen/",
+   "workingDays": 255,
+   "holidaysOnWeekdays": 6,
+   "months": [
+    {
+     "month": "2027-01",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-02",
+     "calendarDays": 28,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 20
+    },
+    {
+     "month": "2027-03",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-04",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-05",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 2,
+     "workingDays": 19
+    },
+    {
+     "month": "2027-06",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-07",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-08",
+     "calendarDays": 31,
+     "weekendDays": 9,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-09",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 1,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-10",
+     "calendarDays": 31,
+     "weekendDays": 10,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 21
+    },
+    {
+     "month": "2027-11",
+     "calendarDays": 30,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 22
+    },
+    {
+     "month": "2027-12",
+     "calendarDays": 31,
+     "weekendDays": 8,
+     "holidaysOnWeekdays": 0,
+     "workingDays": 23
+    }
+   ],
+   "holidays": [
+    {
+     "date": "2027-01-01",
+     "weekday": "Friday",
+     "name": "New Year's Day",
+     "localName": "Neujahr",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-26",
+     "weekday": "Friday",
+     "name": "Good Friday",
+     "localName": "Karfreitag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-03-29",
+     "weekday": "Monday",
+     "name": "Easter Monday",
+     "localName": "Ostermontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-01",
+     "weekday": "Saturday",
+     "name": "Labour Day",
+     "localName": "Tag der Arbeit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-05-06",
+     "weekday": "Thursday",
+     "name": "Ascension Day",
+     "localName": "Christi Himmelfahrt",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-05-17",
+     "weekday": "Monday",
+     "name": "Whit Monday",
+     "localName": "Pfingstmontag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-09-20",
+     "weekday": "Monday",
+     "name": "World Children's Day",
+     "localName": "Weltkindertag",
+     "onWeekend": false
+    },
+    {
+     "date": "2027-10-03",
+     "weekday": "Sunday",
+     "name": "German Unity Day",
+     "localName": "Tag der Deutschen Einheit",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-10-31",
+     "weekday": "Sunday",
+     "name": "Reformation Day",
+     "localName": "Reformationstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-25",
+     "weekday": "Saturday",
+     "name": "Christmas Day",
+     "localName": "Erster Weihnachtstag",
+     "onWeekend": true
+    },
+    {
+     "date": "2027-12-26",
+     "weekday": "Sunday",
+     "name": "Second Day of Christmas",
+     "localName": "Zweiter Weihnachtstag",
+     "onWeekend": true
+    }
+   ],
+   "longWeekends": [
+    {
+     "from": "2027-01-01",
+     "to": "2027-01-03",
+     "daysOff": 3,
+     "holidays": [
+      "2027-01-01"
+     ]
+    },
+    {
+     "from": "2027-03-26",
+     "to": "2027-03-29",
+     "daysOff": 4,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "from": "2027-05-15",
+     "to": "2027-05-17",
+     "daysOff": 3,
+     "holidays": [
+      "2027-05-17"
+     ]
+    },
+    {
+     "from": "2027-09-18",
+     "to": "2027-09-20",
+     "daysOff": 3,
+     "holidays": [
+      "2027-09-20"
+     ]
+    }
+   ],
+   "breaks": [
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-22",
+      "2027-03-23",
+      "2027-03-24",
+      "2027-03-25"
+     ],
+     "from": "2027-03-20",
+     "to": "2027-03-29",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02"
+     ],
+     "from": "2027-03-26",
+     "to": "2027-04-04",
+     "daysOff": 10,
+     "holidays": [
+      "2027-03-26",
+      "2027-03-29"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-03",
+      "2027-05-04",
+      "2027-05-05",
+      "2027-05-07"
+     ],
+     "from": "2027-05-01",
+     "to": "2027-05-09",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 1,
+     "leave": [
+      "2027-05-07"
+     ],
+     "from": "2027-05-06",
+     "to": "2027-05-09",
+     "daysOff": 4,
+     "holidays": [
+      "2027-05-06"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-05-18",
+      "2027-05-19",
+      "2027-05-20",
+      "2027-05-21"
+     ],
+     "from": "2027-05-15",
+     "to": "2027-05-23",
+     "daysOff": 9,
+     "holidays": [
+      "2027-05-17"
+     ]
+    },
+    {
+     "leaveDays": 4,
+     "leave": [
+      "2027-09-21",
+      "2027-09-22",
+      "2027-09-23",
+      "2027-09-24"
+     ],
+     "from": "2027-09-18",
+     "to": "2027-09-26",
+     "daysOff": 9,
+     "holidays": [
+      "2027-09-20"
+     ]
+    }
+   ]
+  }
+ ]
+}

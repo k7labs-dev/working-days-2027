@@ -1,0 +1,325 @@
+place_code,place,month,calendar_days,weekend_days,holidays_on_weekdays,working_days
+US,United States,2027-01,31,10,2,19
+US,United States,2027-02,28,8,1,19
+US,United States,2027-03,31,8,0,23
+US,United States,2027-04,30,8,0,22
+US,United States,2027-05,31,10,1,20
+US,United States,2027-06,30,8,1,21
+US,United States,2027-07,31,9,1,21
+US,United States,2027-08,31,9,0,22
+US,United States,2027-09,30,8,1,21
+US,United States,2027-10,31,10,1,20
+US,United States,2027-11,30,8,2,20
+US,United States,2027-12,31,8,2,21
+GB-ENG,England,2027-01,31,10,1,20
+GB-ENG,England,2027-02,28,8,0,20
+GB-ENG,England,2027-03,31,8,2,21
+GB-ENG,England,2027-04,30,8,0,22
+GB-ENG,England,2027-05,31,10,2,19
+GB-ENG,England,2027-06,30,8,0,22
+GB-ENG,England,2027-07,31,9,0,22
+GB-ENG,England,2027-08,31,9,1,21
+GB-ENG,England,2027-09,30,8,0,22
+GB-ENG,England,2027-10,31,10,0,21
+GB-ENG,England,2027-11,30,8,0,22
+GB-ENG,England,2027-12,31,8,2,21
+IE,Ireland,2027-01,31,10,1,20
+IE,Ireland,2027-02,28,8,1,19
+IE,Ireland,2027-03,31,8,2,21
+IE,Ireland,2027-04,30,8,0,22
+IE,Ireland,2027-05,31,10,1,20
+IE,Ireland,2027-06,30,8,1,21
+IE,Ireland,2027-07,31,9,0,22
+IE,Ireland,2027-08,31,9,1,21
+IE,Ireland,2027-09,30,8,0,22
+IE,Ireland,2027-10,31,10,1,20
+IE,Ireland,2027-11,30,8,0,22
+IE,Ireland,2027-12,31,8,0,23
+DE,Germany,2027-01,31,10,1,20
+DE,Germany,2027-02,28,8,0,20
+DE,Germany,2027-03,31,8,2,21
+DE,Germany,2027-04,30,8,0,22
+DE,Germany,2027-05,31,10,2,19
+DE,Germany,2027-06,30,8,0,22
+DE,Germany,2027-07,31,9,0,22
+DE,Germany,2027-08,31,9,0,22
+DE,Germany,2027-09,30,8,0,22
+DE,Germany,2027-10,31,10,0,21
+DE,Germany,2027-11,30,8,0,22
+DE,Germany,2027-12,31,8,0,23
+AT,Austria,2027-01,31,10,2,19
+AT,Austria,2027-02,28,8,0,20
+AT,Austria,2027-03,31,8,1,22
+AT,Austria,2027-04,30,8,0,22
+AT,Austria,2027-05,31,10,3,18
+AT,Austria,2027-06,30,8,0,22
+AT,Austria,2027-07,31,9,0,22
+AT,Austria,2027-08,31,9,0,22
+AT,Austria,2027-09,30,8,0,22
+AT,Austria,2027-10,31,10,1,20
+AT,Austria,2027-11,30,8,1,21
+AT,Austria,2027-12,31,8,1,22
+FR,France,2027-01,31,10,1,20
+FR,France,2027-02,28,8,0,20
+FR,France,2027-03,31,8,1,22
+FR,France,2027-04,30,8,0,22
+FR,France,2027-05,31,10,2,19
+FR,France,2027-06,30,8,0,22
+FR,France,2027-07,31,9,1,21
+FR,France,2027-08,31,9,0,22
+FR,France,2027-09,30,8,0,22
+FR,France,2027-10,31,10,0,21
+FR,France,2027-11,30,8,2,20
+FR,France,2027-12,31,8,0,23
+BE,Belgium,2027-01,31,10,1,20
+BE,Belgium,2027-02,28,8,0,20
+BE,Belgium,2027-03,31,8,1,22
+BE,Belgium,2027-04,30,8,0,22
+BE,Belgium,2027-05,31,10,2,19
+BE,Belgium,2027-06,30,8,0,22
+BE,Belgium,2027-07,31,9,1,21
+BE,Belgium,2027-08,31,9,0,22
+BE,Belgium,2027-09,30,8,0,22
+BE,Belgium,2027-10,31,10,0,21
+BE,Belgium,2027-11,30,8,2,20
+BE,Belgium,2027-12,31,8,0,23
+NL,Netherlands,2027-01,31,10,1,20
+NL,Netherlands,2027-02,28,8,0,20
+NL,Netherlands,2027-03,31,8,1,22
+NL,Netherlands,2027-04,30,8,1,21
+NL,Netherlands,2027-05,31,10,2,19
+NL,Netherlands,2027-06,30,8,0,22
+NL,Netherlands,2027-07,31,9,0,22
+NL,Netherlands,2027-08,31,9,0,22
+NL,Netherlands,2027-09,30,8,0,22
+NL,Netherlands,2027-10,31,10,0,21
+NL,Netherlands,2027-11,30,8,0,22
+NL,Netherlands,2027-12,31,8,0,23
+ES,Spain,2027-01,31,10,2,19
+ES,Spain,2027-02,28,8,0,20
+ES,Spain,2027-03,31,8,1,22
+ES,Spain,2027-04,30,8,0,22
+ES,Spain,2027-05,31,10,0,21
+ES,Spain,2027-06,30,8,0,22
+ES,Spain,2027-07,31,9,0,22
+ES,Spain,2027-08,31,9,0,22
+ES,Spain,2027-09,30,8,0,22
+ES,Spain,2027-10,31,10,1,20
+ES,Spain,2027-11,30,8,1,21
+ES,Spain,2027-12,31,8,2,21
+IT,Italy,2027-01,31,10,2,19
+IT,Italy,2027-02,28,8,0,20
+IT,Italy,2027-03,31,8,1,22
+IT,Italy,2027-04,30,8,0,22
+IT,Italy,2027-05,31,10,0,21
+IT,Italy,2027-06,30,8,1,21
+IT,Italy,2027-07,31,9,0,22
+IT,Italy,2027-08,31,9,0,22
+IT,Italy,2027-09,30,8,0,22
+IT,Italy,2027-10,31,10,1,20
+IT,Italy,2027-11,30,8,1,21
+IT,Italy,2027-12,31,8,1,22
+PL,Poland,2027-01,31,10,2,19
+PL,Poland,2027-02,28,8,0,20
+PL,Poland,2027-03,31,8,1,22
+PL,Poland,2027-04,30,8,0,22
+PL,Poland,2027-05,31,10,2,19
+PL,Poland,2027-06,30,8,0,22
+PL,Poland,2027-07,31,9,0,22
+PL,Poland,2027-08,31,9,0,22
+PL,Poland,2027-09,30,8,0,22
+PL,Poland,2027-10,31,10,0,21
+PL,Poland,2027-11,30,8,2,20
+PL,Poland,2027-12,31,8,1,22
+DE-BW,Germany: Baden-Württemberg,2027-01,31,10,2,19
+DE-BW,Germany: Baden-Württemberg,2027-02,28,8,0,20
+DE-BW,Germany: Baden-Württemberg,2027-03,31,8,2,21
+DE-BW,Germany: Baden-Württemberg,2027-04,30,8,0,22
+DE-BW,Germany: Baden-Württemberg,2027-05,31,10,3,18
+DE-BW,Germany: Baden-Württemberg,2027-06,30,8,0,22
+DE-BW,Germany: Baden-Württemberg,2027-07,31,9,0,22
+DE-BW,Germany: Baden-Württemberg,2027-08,31,9,0,22
+DE-BW,Germany: Baden-Württemberg,2027-09,30,8,0,22
+DE-BW,Germany: Baden-Württemberg,2027-10,31,10,0,21
+DE-BW,Germany: Baden-Württemberg,2027-11,30,8,1,21
+DE-BW,Germany: Baden-Württemberg,2027-12,31,8,0,23
+DE-BY,Germany: Bayern,2027-01,31,10,2,19
+DE-BY,Germany: Bayern,2027-02,28,8,0,20
+DE-BY,Germany: Bayern,2027-03,31,8,2,21
+DE-BY,Germany: Bayern,2027-04,30,8,0,22
+DE-BY,Germany: Bayern,2027-05,31,10,3,18
+DE-BY,Germany: Bayern,2027-06,30,8,0,22
+DE-BY,Germany: Bayern,2027-07,31,9,0,22
+DE-BY,Germany: Bayern,2027-08,31,9,0,22
+DE-BY,Germany: Bayern,2027-09,30,8,0,22
+DE-BY,Germany: Bayern,2027-10,31,10,0,21
+DE-BY,Germany: Bayern,2027-11,30,8,1,21
+DE-BY,Germany: Bayern,2027-12,31,8,0,23
+DE-BE,Germany: Berlin,2027-01,31,10,1,20
+DE-BE,Germany: Berlin,2027-02,28,8,0,20
+DE-BE,Germany: Berlin,2027-03,31,8,3,20
+DE-BE,Germany: Berlin,2027-04,30,8,0,22
+DE-BE,Germany: Berlin,2027-05,31,10,2,19
+DE-BE,Germany: Berlin,2027-06,30,8,0,22
+DE-BE,Germany: Berlin,2027-07,31,9,0,22
+DE-BE,Germany: Berlin,2027-08,31,9,0,22
+DE-BE,Germany: Berlin,2027-09,30,8,0,22
+DE-BE,Germany: Berlin,2027-10,31,10,0,21
+DE-BE,Germany: Berlin,2027-11,30,8,0,22
+DE-BE,Germany: Berlin,2027-12,31,8,0,23
+DE-BB,Germany: Brandenburg,2027-01,31,10,1,20
+DE-BB,Germany: Brandenburg,2027-02,28,8,0,20
+DE-BB,Germany: Brandenburg,2027-03,31,8,2,21
+DE-BB,Germany: Brandenburg,2027-04,30,8,0,22
+DE-BB,Germany: Brandenburg,2027-05,31,10,2,19
+DE-BB,Germany: Brandenburg,2027-06,30,8,0,22
+DE-BB,Germany: Brandenburg,2027-07,31,9,0,22
+DE-BB,Germany: Brandenburg,2027-08,31,9,0,22
+DE-BB,Germany: Brandenburg,2027-09,30,8,0,22
+DE-BB,Germany: Brandenburg,2027-10,31,10,0,21
+DE-BB,Germany: Brandenburg,2027-11,30,8,0,22
+DE-BB,Germany: Brandenburg,2027-12,31,8,0,23
+DE-HB,Germany: Bremen,2027-01,31,10,1,20
+DE-HB,Germany: Bremen,2027-02,28,8,0,20
+DE-HB,Germany: Bremen,2027-03,31,8,2,21
+DE-HB,Germany: Bremen,2027-04,30,8,0,22
+DE-HB,Germany: Bremen,2027-05,31,10,2,19
+DE-HB,Germany: Bremen,2027-06,30,8,0,22
+DE-HB,Germany: Bremen,2027-07,31,9,0,22
+DE-HB,Germany: Bremen,2027-08,31,9,0,22
+DE-HB,Germany: Bremen,2027-09,30,8,0,22
+DE-HB,Germany: Bremen,2027-10,31,10,0,21
+DE-HB,Germany: Bremen,2027-11,30,8,0,22
+DE-HB,Germany: Bremen,2027-12,31,8,0,23
+DE-HH,Germany: Hamburg,2027-01,31,10,1,20
+DE-HH,Germany: Hamburg,2027-02,28,8,0,20
+DE-HH,Germany: Hamburg,2027-03,31,8,2,21
+DE-HH,Germany: Hamburg,2027-04,30,8,0,22
+DE-HH,Germany: Hamburg,2027-05,31,10,2,19
+DE-HH,Germany: Hamburg,2027-06,30,8,0,22
+DE-HH,Germany: Hamburg,2027-07,31,9,0,22
+DE-HH,Germany: Hamburg,2027-08,31,9,0,22
+DE-HH,Germany: Hamburg,2027-09,30,8,0,22
+DE-HH,Germany: Hamburg,2027-10,31,10,0,21
+DE-HH,Germany: Hamburg,2027-11,30,8,0,22
+DE-HH,Germany: Hamburg,2027-12,31,8,0,23
+DE-HE,Germany: Hessen,2027-01,31,10,1,20
+DE-HE,Germany: Hessen,2027-02,28,8,0,20
+DE-HE,Germany: Hessen,2027-03,31,8,2,21
+DE-HE,Germany: Hessen,2027-04,30,8,0,22
+DE-HE,Germany: Hessen,2027-05,31,10,3,18
+DE-HE,Germany: Hessen,2027-06,30,8,0,22
+DE-HE,Germany: Hessen,2027-07,31,9,0,22
+DE-HE,Germany: Hessen,2027-08,31,9,0,22
+DE-HE,Germany: Hessen,2027-09,30,8,0,22
+DE-HE,Germany: Hessen,2027-10,31,10,0,21
+DE-HE,Germany: Hessen,2027-11,30,8,0,22
+DE-HE,Germany: Hessen,2027-12,31,8,0,23
+DE-MV,Germany: Mecklenburg-Vorpommern,2027-01,31,10,1,20
+DE-MV,Germany: Mecklenburg-Vorpommern,2027-02,28,8,0,20
+DE-MV,Germany: Mecklenburg-Vorpommern,2027-03,31,8,3,20
+DE-MV,Germany: Mecklenburg-Vorpommern,2027-04,30,8,0,22
+DE-MV,Germany: Mecklenburg-Vorpommern,2027-05,31,10,2,19
+DE-MV,Germany: Mecklenburg-Vorpommern,2027-06,30,8,0,22
+DE-MV,Germany: Mecklenburg-Vorpommern,2027-07,31,9,0,22
+DE-MV,Germany: Mecklenburg-Vorpommern,2027-08,31,9,0,22
+DE-MV,Germany: Mecklenburg-Vorpommern,2027-09,30,8,0,22
+DE-MV,Germany: Mecklenburg-Vorpommern,2027-10,31,10,0,21
+DE-MV,Germany: Mecklenburg-Vorpommern,2027-11,30,8,0,22
+DE-MV,Germany: Mecklenburg-Vorpommern,2027-12,31,8,0,23
+DE-NI,Germany: Niedersachsen,2027-01,31,10,1,20
+DE-NI,Germany: Niedersachsen,2027-02,28,8,0,20
+DE-NI,Germany: Niedersachsen,2027-03,31,8,2,21
+DE-NI,Germany: Niedersachsen,2027-04,30,8,0,22
+DE-NI,Germany: Niedersachsen,2027-05,31,10,2,19
+DE-NI,Germany: Niedersachsen,2027-06,30,8,0,22
+DE-NI,Germany: Niedersachsen,2027-07,31,9,0,22
+DE-NI,Germany: Niedersachsen,2027-08,31,9,0,22
+DE-NI,Germany: Niedersachsen,2027-09,30,8,0,22
+DE-NI,Germany: Niedersachsen,2027-10,31,10,0,21
+DE-NI,Germany: Niedersachsen,2027-11,30,8,0,22
+DE-NI,Germany: Niedersachsen,2027-12,31,8,0,23
+DE-NW,Germany: Nordrhein-Westfalen,2027-01,31,10,1,20
+DE-NW,Germany: Nordrhein-Westfalen,2027-02,28,8,0,20
+DE-NW,Germany: Nordrhein-Westfalen,2027-03,31,8,2,21
+DE-NW,Germany: Nordrhein-Westfalen,2027-04,30,8,0,22
+DE-NW,Germany: Nordrhein-Westfalen,2027-05,31,10,3,18
+DE-NW,Germany: Nordrhein-Westfalen,2027-06,30,8,0,22
+DE-NW,Germany: Nordrhein-Westfalen,2027-07,31,9,0,22
+DE-NW,Germany: Nordrhein-Westfalen,2027-08,31,9,0,22
+DE-NW,Germany: Nordrhein-Westfalen,2027-09,30,8,0,22
+DE-NW,Germany: Nordrhein-Westfalen,2027-10,31,10,0,21
+DE-NW,Germany: Nordrhein-Westfalen,2027-11,30,8,1,21
+DE-NW,Germany: Nordrhein-Westfalen,2027-12,31,8,0,23
+DE-RP,Germany: Rheinland-Pfalz,2027-01,31,10,1,20
+DE-RP,Germany: Rheinland-Pfalz,2027-02,28,8,0,20
+DE-RP,Germany: Rheinland-Pfalz,2027-03,31,8,2,21
+DE-RP,Germany: Rheinland-Pfalz,2027-04,30,8,0,22
+DE-RP,Germany: Rheinland-Pfalz,2027-05,31,10,3,18
+DE-RP,Germany: Rheinland-Pfalz,2027-06,30,8,0,22
+DE-RP,Germany: Rheinland-Pfalz,2027-07,31,9,0,22
+DE-RP,Germany: Rheinland-Pfalz,2027-08,31,9,0,22
+DE-RP,Germany: Rheinland-Pfalz,2027-09,30,8,0,22
+DE-RP,Germany: Rheinland-Pfalz,2027-10,31,10,0,21
+DE-RP,Germany: Rheinland-Pfalz,2027-11,30,8,1,21
+DE-RP,Germany: Rheinland-Pfalz,2027-12,31,8,0,23
+DE-SL,Germany: Saarland,2027-01,31,10,1,20
+DE-SL,Germany: Saarland,2027-02,28,8,0,20
+DE-SL,Germany: Saarland,2027-03,31,8,2,21
+DE-SL,Germany: Saarland,2027-04,30,8,0,22
+DE-SL,Germany: Saarland,2027-05,31,10,3,18
+DE-SL,Germany: Saarland,2027-06,30,8,0,22
+DE-SL,Germany: Saarland,2027-07,31,9,0,22
+DE-SL,Germany: Saarland,2027-08,31,9,0,22
+DE-SL,Germany: Saarland,2027-09,30,8,0,22
+DE-SL,Germany: Saarland,2027-10,31,10,0,21
+DE-SL,Germany: Saarland,2027-11,30,8,1,21
+DE-SL,Germany: Saarland,2027-12,31,8,0,23
+DE-SN,Germany: Sachsen,2027-01,31,10,1,20
+DE-SN,Germany: Sachsen,2027-02,28,8,0,20
+DE-SN,Germany: Sachsen,2027-03,31,8,2,21
+DE-SN,Germany: Sachsen,2027-04,30,8,0,22
+DE-SN,Germany: Sachsen,2027-05,31,10,2,19
+DE-SN,Germany: Sachsen,2027-06,30,8,0,22
+DE-SN,Germany: Sachsen,2027-07,31,9,0,22
+DE-SN,Germany: Sachsen,2027-08,31,9,0,22
+DE-SN,Germany: Sachsen,2027-09,30,8,0,22
+DE-SN,Germany: Sachsen,2027-10,31,10,0,21
+DE-SN,Germany: Sachsen,2027-11,30,8,1,21
+DE-SN,Germany: Sachsen,2027-12,31,8,0,23
+DE-ST,Germany: Sachsen-Anhalt,2027-01,31,10,2,19
+DE-ST,Germany: Sachsen-Anhalt,2027-02,28,8,0,20
+DE-ST,Germany: Sachsen-Anhalt,2027-03,31,8,2,21
+DE-ST,Germany: Sachsen-Anhalt,2027-04,30,8,0,22
+DE-ST,Germany: Sachsen-Anhalt,2027-05,31,10,2,19
+DE-ST,Germany: Sachsen-Anhalt,2027-06,30,8,0,22
+DE-ST,Germany: Sachsen-Anhalt,2027-07,31,9,0,22
+DE-ST,Germany: Sachsen-Anhalt,2027-08,31,9,0,22
+DE-ST,Germany: Sachsen-Anhalt,2027-09,30,8,0,22
+DE-ST,Germany: Sachsen-Anhalt,2027-10,31,10,0,21
+DE-ST,Germany: Sachsen-Anhalt,2027-11,30,8,0,22
+DE-ST,Germany: Sachsen-Anhalt,2027-12,31,8,0,23
+DE-SH,Germany: Schleswig-Holstein,2027-01,31,10,1,20
+DE-SH,Germany: Schleswig-Holstein,2027-02,28,8,0,20
+DE-SH,Germany: Schleswig-Holstein,2027-03,31,8,2,21
+DE-SH,Germany: Schleswig-Holstein,2027-04,30,8,0,22
+DE-SH,Germany: Schleswig-Holstein,2027-05,31,10,2,19
+DE-SH,Germany: Schleswig-Holstein,2027-06,30,8,0,22
+DE-SH,Germany: Schleswig-Holstein,2027-07,31,9,0,22
+DE-SH,Germany: Schleswig-Holstein,2027-08,31,9,0,22
+DE-SH,Germany: Schleswig-Holstein,2027-09,30,8,0,22
+DE-SH,Germany: Schleswig-Holstein,2027-10,31,10,0,21
+DE-SH,Germany: Schleswig-Holstein,2027-11,30,8,0,22
+DE-SH,Germany: Schleswig-Holstein,2027-12,31,8,0,23
+DE-TH,Germany: Thüringen,2027-01,31,10,1,20
+DE-TH,Germany: Thüringen,2027-02,28,8,0,20
+DE-TH,Germany: Thüringen,2027-03,31,8,2,21
+DE-TH,Germany: Thüringen,2027-04,30,8,0,22
+DE-TH,Germany: Thüringen,2027-05,31,10,2,19
+DE-TH,Germany: Thüringen,2027-06,30,8,0,22
+DE-TH,Germany: Thüringen,2027-07,31,9,0,22
+DE-TH,Germany: Thüringen,2027-08,31,9,0,22
+DE-TH,Germany: Thüringen,2027-09,30,8,1,21
+DE-TH,Germany: Thüringen,2027-10,31,10,0,21
+DE-TH,Germany: Thüringen,2027-11,30,8,0,22
+DE-TH,Germany: Thüringen,2027-12,31,8,0,23

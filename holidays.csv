@@ -1,0 +1,293 @@
+place_code,place,date,weekday,name,local_name
+US,United States,2027-01-01,Friday,New Year's Day,New Year's Day
+US,United States,2027-01-18,Monday,Martin Luther King Jr. Day,Martin Luther King Jr. Day
+US,United States,2027-02-15,Monday,Presidents' Day (Washington's Birthday),Presidents' Day (Washington's Birthday)
+US,United States,2027-05-31,Monday,Memorial Day,Memorial Day
+US,United States,2027-06-18,Friday,Juneteenth National Independence Day (observed),Juneteenth National Independence Day
+US,United States,2027-07-05,Monday,Independence Day (observed),Independence Day
+US,United States,2027-09-06,Monday,Labor Day,Labor Day
+US,United States,2027-10-11,Monday,Columbus Day,Columbus Day
+US,United States,2027-11-11,Thursday,Veterans Day,Veterans Day
+US,United States,2027-11-25,Thursday,Thanksgiving Day,Thanksgiving Day
+US,United States,2027-12-24,Friday,Christmas Day (observed),Christmas Day
+US,United States,2027-12-31,Friday,"New Year's Day (observed, for 2028)",New Year's Day
+GB-ENG,England,2027-01-01,Friday,New Year's Day,New Year's Day
+GB-ENG,England,2027-03-26,Friday,Good Friday,Good Friday
+GB-ENG,England,2027-03-29,Monday,Easter Monday,Easter Monday
+GB-ENG,England,2027-05-03,Monday,Early May Bank Holiday,Early May Bank Holiday
+GB-ENG,England,2027-05-31,Monday,Spring Bank Holiday,Spring Bank Holiday
+GB-ENG,England,2027-08-30,Monday,Summer Bank Holiday,Summer Bank Holiday
+GB-ENG,England,2027-12-27,Monday,Christmas Day (substitute day),Christmas Day
+GB-ENG,England,2027-12-28,Tuesday,Boxing Day (substitute day),Boxing Day
+IE,Ireland,2027-01-01,Friday,New Year's Day,New Year's Day
+IE,Ireland,2027-02-01,Monday,St Brigid's Day,St Brigid's Day
+IE,Ireland,2027-03-17,Wednesday,St Patrick's Day,St Patrick's Day
+IE,Ireland,2027-03-29,Monday,Easter Monday,Easter Monday
+IE,Ireland,2027-05-03,Monday,May Bank Holiday,May Bank Holiday
+IE,Ireland,2027-06-07,Monday,June Bank Holiday,June Bank Holiday
+IE,Ireland,2027-08-02,Monday,August Bank Holiday,August Bank Holiday
+IE,Ireland,2027-10-25,Monday,October Bank Holiday,October Bank Holiday
+IE,Ireland,2027-12-25,Saturday,Christmas Day,Christmas Day
+IE,Ireland,2027-12-26,Sunday,St Stephen's Day,St Stephen's Day
+DE,Germany,2027-01-01,Friday,New Year's Day,Neujahr
+DE,Germany,2027-03-26,Friday,Good Friday,Karfreitag
+DE,Germany,2027-03-29,Monday,Easter Monday,Ostermontag
+DE,Germany,2027-05-01,Saturday,Labour Day,Tag der Arbeit
+DE,Germany,2027-05-06,Thursday,Ascension Day,Christi Himmelfahrt
+DE,Germany,2027-05-17,Monday,Whit Monday,Pfingstmontag
+DE,Germany,2027-10-03,Sunday,German Unity Day,Tag der Deutschen Einheit
+DE,Germany,2027-12-25,Saturday,Christmas Day,Erster Weihnachtstag
+DE,Germany,2027-12-26,Sunday,Second Day of Christmas,Zweiter Weihnachtstag
+AT,Austria,2027-01-01,Friday,New Year's Day,Neujahr
+AT,Austria,2027-01-06,Wednesday,Epiphany,Heilige Drei Könige
+AT,Austria,2027-03-29,Monday,Easter Monday,Ostermontag
+AT,Austria,2027-05-01,Saturday,Labour Day,Staatsfeiertag
+AT,Austria,2027-05-06,Thursday,Ascension Day,Christi Himmelfahrt
+AT,Austria,2027-05-17,Monday,Whit Monday,Pfingstmontag
+AT,Austria,2027-05-27,Thursday,Corpus Christi,Fronleichnam
+AT,Austria,2027-08-15,Sunday,Assumption Day,Mariä Himmelfahrt
+AT,Austria,2027-10-26,Tuesday,National Day,Nationalfeiertag
+AT,Austria,2027-11-01,Monday,All Saints' Day,Allerheiligen
+AT,Austria,2027-12-08,Wednesday,Immaculate Conception,Mariä Empfängnis
+AT,Austria,2027-12-25,Saturday,Christmas Day,Christtag
+AT,Austria,2027-12-26,Sunday,Saint Stephen's Day,Stephanstag
+FR,France,2027-01-01,Friday,New Year's Day,Jour de l'an
+FR,France,2027-03-29,Monday,Easter Monday,Lundi de Pâques
+FR,France,2027-05-01,Saturday,Labour Day,Fête du Travail
+FR,France,2027-05-06,Thursday,Ascension Day,Ascension
+FR,France,2027-05-08,Saturday,Victory Day,Victoire 1945
+FR,France,2027-05-17,Monday,Whit Monday,Lundi de Pentecôte
+FR,France,2027-07-14,Wednesday,National Day,Fête nationale
+FR,France,2027-08-15,Sunday,Assumption Day,Assomption
+FR,France,2027-11-01,Monday,All Saints' Day,Toussaint
+FR,France,2027-11-11,Thursday,Armistice Day,Armistice 1918
+FR,France,2027-12-25,Saturday,Christmas Day,Noël
+BE,Belgium,2027-01-01,Friday,New Year's Day,Nieuwjaar
+BE,Belgium,2027-03-29,Monday,Easter Monday,Paasmaandag
+BE,Belgium,2027-05-01,Saturday,Labour Day,Dag van de Arbeid
+BE,Belgium,2027-05-06,Thursday,Ascension Day,Onze-Lieve-Heer-Hemelvaart
+BE,Belgium,2027-05-17,Monday,Whit Monday,Pinkstermaandag
+BE,Belgium,2027-07-21,Wednesday,National Day,Nationale feestdag
+BE,Belgium,2027-08-15,Sunday,Assumption Day,Onze-Lieve-Vrouw-Hemelvaart
+BE,Belgium,2027-11-01,Monday,All Saints' Day,Allerheiligen
+BE,Belgium,2027-11-11,Thursday,Armistice Day,Wapenstilstand
+BE,Belgium,2027-12-25,Saturday,Christmas Day,Kerstmis
+NL,Netherlands,2027-01-01,Friday,New Year's Day,Nieuwjaarsdag
+NL,Netherlands,2027-03-28,Sunday,Easter Sunday,Eerste paasdag
+NL,Netherlands,2027-03-29,Monday,Easter Monday,Tweede paasdag
+NL,Netherlands,2027-04-27,Tuesday,King's Day,Koningsdag
+NL,Netherlands,2027-05-06,Thursday,Ascension Day,Hemelvaartsdag
+NL,Netherlands,2027-05-16,Sunday,Whit Sunday,Eerste pinksterdag
+NL,Netherlands,2027-05-17,Monday,Whit Monday,Tweede pinksterdag
+NL,Netherlands,2027-12-25,Saturday,Christmas Day,Eerste kerstdag
+NL,Netherlands,2027-12-26,Sunday,Second Day of Christmas,Tweede kerstdag
+ES,Spain,2027-01-01,Friday,New Year's Day,Año Nuevo
+ES,Spain,2027-01-06,Wednesday,Epiphany,Día de Reyes / Epifanía del Señor
+ES,Spain,2027-03-26,Friday,Good Friday,Viernes Santo
+ES,Spain,2027-05-01,Saturday,Labour Day,Fiesta del Trabajo
+ES,Spain,2027-10-12,Tuesday,National Day,Fiesta Nacional de España
+ES,Spain,2027-11-01,Monday,All Saints' Day,Todos los Santos
+ES,Spain,2027-12-06,Monday,Constitution Day,Día de la Constitución
+ES,Spain,2027-12-08,Wednesday,Immaculate Conception,Inmaculada Concepción
+ES,Spain,2027-12-25,Saturday,Christmas Day,Navidad
+IT,Italy,2027-01-01,Friday,New Year's Day,Capodanno
+IT,Italy,2027-01-06,Wednesday,Epiphany,Epifania
+IT,Italy,2027-03-28,Sunday,Easter Sunday,Pasqua
+IT,Italy,2027-03-29,Monday,Easter Monday,Lunedì dell'Angelo
+IT,Italy,2027-04-25,Sunday,Liberation Day,Anniversario della Liberazione
+IT,Italy,2027-05-01,Saturday,Labour Day,Festa del Lavoro
+IT,Italy,2027-06-02,Wednesday,Republic Day,Festa della Repubblica
+IT,Italy,2027-08-15,Sunday,Assumption Day,Assunzione (Ferragosto)
+IT,Italy,2027-10-04,Monday,"Saint Francis of Assisi, Patron Saint of Italy",San Francesco d'Assisi
+IT,Italy,2027-11-01,Monday,All Saints' Day,Ognissanti
+IT,Italy,2027-12-08,Wednesday,Immaculate Conception,Immacolata Concezione
+IT,Italy,2027-12-25,Saturday,Christmas Day,Natale
+IT,Italy,2027-12-26,Sunday,Saint Stephen's Day,Santo Stefano
+PL,Poland,2027-01-01,Friday,New Year's Day,Nowy Rok
+PL,Poland,2027-01-06,Wednesday,Epiphany,Święto Trzech Króli
+PL,Poland,2027-03-28,Sunday,Easter Sunday,Wielkanoc
+PL,Poland,2027-03-29,Monday,Easter Monday,Poniedziałek Wielkanocny
+PL,Poland,2027-05-01,Saturday,Labour Day,Święto Pracy
+PL,Poland,2027-05-03,Monday,National Day of the Third of May,Święto Konstytucji 3 Maja
+PL,Poland,2027-05-16,Sunday,Whit Sunday,Zielone Świątki
+PL,Poland,2027-05-27,Thursday,Corpus Christi,Boże Ciało
+PL,Poland,2027-08-15,Sunday,Assumption Day,Wniebowzięcie Najświętszej Maryi Panny
+PL,Poland,2027-11-01,Monday,All Saints' Day,Wszystkich Świętych
+PL,Poland,2027-11-11,Thursday,National Independence Day,Narodowe Święto Niepodległości
+PL,Poland,2027-12-24,Friday,Christmas Eve,Wigilia Bożego Narodzenia
+PL,Poland,2027-12-25,Saturday,Christmas Day,Boże Narodzenie
+PL,Poland,2027-12-26,Sunday,Second Day of Christmas,Drugi dzień Bożego Narodzenia
+DE-BW,Germany: Baden-Württemberg,2027-01-01,Friday,New Year's Day,Neujahr
+DE-BW,Germany: Baden-Württemberg,2027-01-06,Wednesday,Epiphany,Heilige Drei Könige
+DE-BW,Germany: Baden-Württemberg,2027-03-26,Friday,Good Friday,Karfreitag
+DE-BW,Germany: Baden-Württemberg,2027-03-29,Monday,Easter Monday,Ostermontag
+DE-BW,Germany: Baden-Württemberg,2027-05-01,Saturday,Labour Day,Tag der Arbeit
+DE-BW,Germany: Baden-Württemberg,2027-05-06,Thursday,Ascension Day,Christi Himmelfahrt
+DE-BW,Germany: Baden-Württemberg,2027-05-17,Monday,Whit Monday,Pfingstmontag
+DE-BW,Germany: Baden-Württemberg,2027-05-27,Thursday,Corpus Christi,Fronleichnam
+DE-BW,Germany: Baden-Württemberg,2027-10-03,Sunday,German Unity Day,Tag der Deutschen Einheit
+DE-BW,Germany: Baden-Württemberg,2027-11-01,Monday,All Saints' Day,Allerheiligen
+DE-BW,Germany: Baden-Württemberg,2027-12-25,Saturday,Christmas Day,Erster Weihnachtstag
+DE-BW,Germany: Baden-Württemberg,2027-12-26,Sunday,Second Day of Christmas,Zweiter Weihnachtstag
+DE-BY,Germany: Bayern,2027-01-01,Friday,New Year's Day,Neujahr
+DE-BY,Germany: Bayern,2027-01-06,Wednesday,Epiphany,Heilige Drei Könige
+DE-BY,Germany: Bayern,2027-03-26,Friday,Good Friday,Karfreitag
+DE-BY,Germany: Bayern,2027-03-29,Monday,Easter Monday,Ostermontag
+DE-BY,Germany: Bayern,2027-05-01,Saturday,Labour Day,Tag der Arbeit
+DE-BY,Germany: Bayern,2027-05-06,Thursday,Ascension Day,Christi Himmelfahrt
+DE-BY,Germany: Bayern,2027-05-17,Monday,Whit Monday,Pfingstmontag
+DE-BY,Germany: Bayern,2027-05-27,Thursday,Corpus Christi,Fronleichnam
+DE-BY,Germany: Bayern,2027-10-03,Sunday,German Unity Day,Tag der Deutschen Einheit
+DE-BY,Germany: Bayern,2027-11-01,Monday,All Saints' Day,Allerheiligen
+DE-BY,Germany: Bayern,2027-12-25,Saturday,Christmas Day,Erster Weihnachtstag
+DE-BY,Germany: Bayern,2027-12-26,Sunday,Second Day of Christmas,Zweiter Weihnachtstag
+DE-BE,Germany: Berlin,2027-01-01,Friday,New Year's Day,Neujahr
+DE-BE,Germany: Berlin,2027-03-08,Monday,Women's Day,Internationaler Frauentag
+DE-BE,Germany: Berlin,2027-03-26,Friday,Good Friday,Karfreitag
+DE-BE,Germany: Berlin,2027-03-29,Monday,Easter Monday,Ostermontag
+DE-BE,Germany: Berlin,2027-05-01,Saturday,Labour Day,Tag der Arbeit
+DE-BE,Germany: Berlin,2027-05-06,Thursday,Ascension Day,Christi Himmelfahrt
+DE-BE,Germany: Berlin,2027-05-17,Monday,Whit Monday,Pfingstmontag
+DE-BE,Germany: Berlin,2027-10-03,Sunday,German Unity Day,Tag der Deutschen Einheit
+DE-BE,Germany: Berlin,2027-12-25,Saturday,Christmas Day,Erster Weihnachtstag
+DE-BE,Germany: Berlin,2027-12-26,Sunday,Second Day of Christmas,Zweiter Weihnachtstag
+DE-BB,Germany: Brandenburg,2027-01-01,Friday,New Year's Day,Neujahr
+DE-BB,Germany: Brandenburg,2027-03-26,Friday,Good Friday,Karfreitag
+DE-BB,Germany: Brandenburg,2027-03-28,Sunday,Easter Sunday,Ostersonntag
+DE-BB,Germany: Brandenburg,2027-03-29,Monday,Easter Monday,Ostermontag
+DE-BB,Germany: Brandenburg,2027-05-01,Saturday,Labour Day,Tag der Arbeit
+DE-BB,Germany: Brandenburg,2027-05-06,Thursday,Ascension Day,Christi Himmelfahrt
+DE-BB,Germany: Brandenburg,2027-05-16,Sunday,Whit Sunday,Pfingstsonntag
+DE-BB,Germany: Brandenburg,2027-05-17,Monday,Whit Monday,Pfingstmontag
+DE-BB,Germany: Brandenburg,2027-10-03,Sunday,German Unity Day,Tag der Deutschen Einheit
+DE-BB,Germany: Brandenburg,2027-10-31,Sunday,Reformation Day,Reformationstag
+DE-BB,Germany: Brandenburg,2027-12-25,Saturday,Christmas Day,Erster Weihnachtstag
+DE-BB,Germany: Brandenburg,2027-12-26,Sunday,Second Day of Christmas,Zweiter Weihnachtstag
+DE-HB,Germany: Bremen,2027-01-01,Friday,New Year's Day,Neujahr
+DE-HB,Germany: Bremen,2027-03-26,Friday,Good Friday,Karfreitag
+DE-HB,Germany: Bremen,2027-03-29,Monday,Easter Monday,Ostermontag
+DE-HB,Germany: Bremen,2027-05-01,Saturday,Labour Day,Tag der Arbeit
+DE-HB,Germany: Bremen,2027-05-06,Thursday,Ascension Day,Christi Himmelfahrt
+DE-HB,Germany: Bremen,2027-05-17,Monday,Whit Monday,Pfingstmontag
+DE-HB,Germany: Bremen,2027-10-03,Sunday,German Unity Day,Tag der Deutschen Einheit
+DE-HB,Germany: Bremen,2027-10-31,Sunday,Reformation Day,Reformationstag
+DE-HB,Germany: Bremen,2027-12-25,Saturday,Christmas Day,Erster Weihnachtstag
+DE-HB,Germany: Bremen,2027-12-26,Sunday,Second Day of Christmas,Zweiter Weihnachtstag
+DE-HH,Germany: Hamburg,2027-01-01,Friday,New Year's Day,Neujahr
+DE-HH,Germany: Hamburg,2027-03-26,Friday,Good Friday,Karfreitag
+DE-HH,Germany: Hamburg,2027-03-29,Monday,Easter Monday,Ostermontag
+DE-HH,Germany: Hamburg,2027-05-01,Saturday,Labour Day,Tag der Arbeit
+DE-HH,Germany: Hamburg,2027-05-06,Thursday,Ascension Day,Christi Himmelfahrt
+DE-HH,Germany: Hamburg,2027-05-17,Monday,Whit Monday,Pfingstmontag
+DE-HH,Germany: Hamburg,2027-10-03,Sunday,German Unity Day,Tag der Deutschen Einheit
+DE-HH,Germany: Hamburg,2027-10-31,Sunday,Reformation Day,Reformationstag
+DE-HH,Germany: Hamburg,2027-12-25,Saturday,Christmas Day,Erster Weihnachtstag
+DE-HH,Germany: Hamburg,2027-12-26,Sunday,Second Day of Christmas,Zweiter Weihnachtstag
+DE-HE,Germany: Hessen,2027-01-01,Friday,New Year's Day,Neujahr
+DE-HE,Germany: Hessen,2027-03-26,Friday,Good Friday,Karfreitag
+DE-HE,Germany: Hessen,2027-03-29,Monday,Easter Monday,Ostermontag
+DE-HE,Germany: Hessen,2027-05-01,Saturday,Labour Day,Tag der Arbeit
+DE-HE,Germany: Hessen,2027-05-06,Thursday,Ascension Day,Christi Himmelfahrt
+DE-HE,Germany: Hessen,2027-05-17,Monday,Whit Monday,Pfingstmontag
+DE-HE,Germany: Hessen,2027-05-27,Thursday,Corpus Christi,Fronleichnam
+DE-HE,Germany: Hessen,2027-10-03,Sunday,German Unity Day,Tag der Deutschen Einheit
+DE-HE,Germany: Hessen,2027-12-25,Saturday,Christmas Day,Erster Weihnachtstag
+DE-HE,Germany: Hessen,2027-12-26,Sunday,Second Day of Christmas,Zweiter Weihnachtstag
+DE-MV,Germany: Mecklenburg-Vorpommern,2027-01-01,Friday,New Year's Day,Neujahr
+DE-MV,Germany: Mecklenburg-Vorpommern,2027-03-08,Monday,Women's Day,Internationaler Frauentag
+DE-MV,Germany: Mecklenburg-Vorpommern,2027-03-26,Friday,Good Friday,Karfreitag
+DE-MV,Germany: Mecklenburg-Vorpommern,2027-03-29,Monday,Easter Monday,Ostermontag
+DE-MV,Germany: Mecklenburg-Vorpommern,2027-05-01,Saturday,Labour Day,Tag der Arbeit
+DE-MV,Germany: Mecklenburg-Vorpommern,2027-05-06,Thursday,Ascension Day,Christi Himmelfahrt
+DE-MV,Germany: Mecklenburg-Vorpommern,2027-05-17,Monday,Whit Monday,Pfingstmontag
+DE-MV,Germany: Mecklenburg-Vorpommern,2027-10-03,Sunday,German Unity Day,Tag der Deutschen Einheit
+DE-MV,Germany: Mecklenburg-Vorpommern,2027-10-31,Sunday,Reformation Day,Reformationstag
+DE-MV,Germany: Mecklenburg-Vorpommern,2027-12-25,Saturday,Christmas Day,Erster Weihnachtstag
+DE-MV,Germany: Mecklenburg-Vorpommern,2027-12-26,Sunday,Second Day of Christmas,Zweiter Weihnachtstag
+DE-NI,Germany: Niedersachsen,2027-01-01,Friday,New Year's Day,Neujahr
+DE-NI,Germany: Niedersachsen,2027-03-26,Friday,Good Friday,Karfreitag
+DE-NI,Germany: Niedersachsen,2027-03-29,Monday,Easter Monday,Ostermontag
+DE-NI,Germany: Niedersachsen,2027-05-01,Saturday,Labour Day,Tag der Arbeit
+DE-NI,Germany: Niedersachsen,2027-05-06,Thursday,Ascension Day,Christi Himmelfahrt
+DE-NI,Germany: Niedersachsen,2027-05-17,Monday,Whit Monday,Pfingstmontag
+DE-NI,Germany: Niedersachsen,2027-10-03,Sunday,German Unity Day,Tag der Deutschen Einheit
+DE-NI,Germany: Niedersachsen,2027-10-31,Sunday,Reformation Day,Reformationstag
+DE-NI,Germany: Niedersachsen,2027-12-25,Saturday,Christmas Day,Erster Weihnachtstag
+DE-NI,Germany: Niedersachsen,2027-12-26,Sunday,Second Day of Christmas,Zweiter Weihnachtstag
+DE-NW,Germany: Nordrhein-Westfalen,2027-01-01,Friday,New Year's Day,Neujahr
+DE-NW,Germany: Nordrhein-Westfalen,2027-03-26,Friday,Good Friday,Karfreitag
+DE-NW,Germany: Nordrhein-Westfalen,2027-03-29,Monday,Easter Monday,Ostermontag
+DE-NW,Germany: Nordrhein-Westfalen,2027-05-01,Saturday,Labour Day,Tag der Arbeit
+DE-NW,Germany: Nordrhein-Westfalen,2027-05-06,Thursday,Ascension Day,Christi Himmelfahrt
+DE-NW,Germany: Nordrhein-Westfalen,2027-05-17,Monday,Whit Monday,Pfingstmontag
+DE-NW,Germany: Nordrhein-Westfalen,2027-05-27,Thursday,Corpus Christi,Fronleichnam
+DE-NW,Germany: Nordrhein-Westfalen,2027-10-03,Sunday,German Unity Day,Tag der Deutschen Einheit
+DE-NW,Germany: Nordrhein-Westfalen,2027-11-01,Monday,All Saints' Day,Allerheiligen
+DE-NW,Germany: Nordrhein-Westfalen,2027-12-25,Saturday,Christmas Day,Erster Weihnachtstag
+DE-NW,Germany: Nordrhein-Westfalen,2027-12-26,Sunday,Second Day of Christmas,Zweiter Weihnachtstag
+DE-RP,Germany: Rheinland-Pfalz,2027-01-01,Friday,New Year's Day,Neujahr
+DE-RP,Germany: Rheinland-Pfalz,2027-03-26,Friday,Good Friday,Karfreitag
+DE-RP,Germany: Rheinland-Pfalz,2027-03-29,Monday,Easter Monday,Ostermontag
+DE-RP,Germany: Rheinland-Pfalz,2027-05-01,Saturday,Labour Day,Tag der Arbeit
+DE-RP,Germany: Rheinland-Pfalz,2027-05-06,Thursday,Ascension Day,Christi Himmelfahrt
+DE-RP,Germany: Rheinland-Pfalz,2027-05-17,Monday,Whit Monday,Pfingstmontag
+DE-RP,Germany: Rheinland-Pfalz,2027-05-27,Thursday,Corpus Christi,Fronleichnam
+DE-RP,Germany: Rheinland-Pfalz,2027-10-03,Sunday,German Unity Day,Tag der Deutschen Einheit
+DE-RP,Germany: Rheinland-Pfalz,2027-11-01,Monday,All Saints' Day,Allerheiligen
+DE-RP,Germany: Rheinland-Pfalz,2027-12-25,Saturday,Christmas Day,Erster Weihnachtstag
+DE-RP,Germany: Rheinland-Pfalz,2027-12-26,Sunday,Second Day of Christmas,Zweiter Weihnachtstag
+DE-SL,Germany: Saarland,2027-01-01,Friday,New Year's Day,Neujahr
+DE-SL,Germany: Saarland,2027-03-26,Friday,Good Friday,Karfreitag
+DE-SL,Germany: Saarland,2027-03-29,Monday,Easter Monday,Ostermontag
+DE-SL,Germany: Saarland,2027-05-01,Saturday,Labour Day,Tag der Arbeit
+DE-SL,Germany: Saarland,2027-05-06,Thursday,Ascension Day,Christi Himmelfahrt
+DE-SL,Germany: Saarland,2027-05-17,Monday,Whit Monday,Pfingstmontag
+DE-SL,Germany: Saarland,2027-05-27,Thursday,Corpus Christi,Fronleichnam
+DE-SL,Germany: Saarland,2027-08-15,Sunday,Assumption Day,Mariä Himmelfahrt
+DE-SL,Germany: Saarland,2027-10-03,Sunday,German Unity Day,Tag der Deutschen Einheit
+DE-SL,Germany: Saarland,2027-11-01,Monday,All Saints' Day,Allerheiligen
+DE-SL,Germany: Saarland,2027-12-25,Saturday,Christmas Day,Erster Weihnachtstag
+DE-SL,Germany: Saarland,2027-12-26,Sunday,Second Day of Christmas,Zweiter Weihnachtstag
+DE-SN,Germany: Sachsen,2027-01-01,Friday,New Year's Day,Neujahr
+DE-SN,Germany: Sachsen,2027-03-26,Friday,Good Friday,Karfreitag
+DE-SN,Germany: Sachsen,2027-03-29,Monday,Easter Monday,Ostermontag
+DE-SN,Germany: Sachsen,2027-05-01,Saturday,Labour Day,Tag der Arbeit
+DE-SN,Germany: Sachsen,2027-05-06,Thursday,Ascension Day,Christi Himmelfahrt
+DE-SN,Germany: Sachsen,2027-05-17,Monday,Whit Monday,Pfingstmontag
+DE-SN,Germany: Sachsen,2027-10-03,Sunday,German Unity Day,Tag der Deutschen Einheit
+DE-SN,Germany: Sachsen,2027-10-31,Sunday,Reformation Day,Reformationstag
+DE-SN,Germany: Sachsen,2027-11-17,Wednesday,Repentance and Prayer Day,Buß- und Bettag
+DE-SN,Germany: Sachsen,2027-12-25,Saturday,Christmas Day,Erster Weihnachtstag
+DE-SN,Germany: Sachsen,2027-12-26,Sunday,Second Day of Christmas,Zweiter Weihnachtstag
+DE-ST,Germany: Sachsen-Anhalt,2027-01-01,Friday,New Year's Day,Neujahr
+DE-ST,Germany: Sachsen-Anhalt,2027-01-06,Wednesday,Epiphany,Heilige Drei Könige
+DE-ST,Germany: Sachsen-Anhalt,2027-03-26,Friday,Good Friday,Karfreitag
+DE-ST,Germany: Sachsen-Anhalt,2027-03-29,Monday,Easter Monday,Ostermontag
+DE-ST,Germany: Sachsen-Anhalt,2027-05-01,Saturday,Labour Day,Tag der Arbeit
+DE-ST,Germany: Sachsen-Anhalt,2027-05-06,Thursday,Ascension Day,Christi Himmelfahrt
+DE-ST,Germany: Sachsen-Anhalt,2027-05-17,Monday,Whit Monday,Pfingstmontag
+DE-ST,Germany: Sachsen-Anhalt,2027-10-03,Sunday,German Unity Day,Tag der Deutschen Einheit
+DE-ST,Germany: Sachsen-Anhalt,2027-10-31,Sunday,Reformation Day,Reformationstag
+DE-ST,Germany: Sachsen-Anhalt,2027-12-25,Saturday,Christmas Day,Erster Weihnachtstag
+DE-ST,Germany: Sachsen-Anhalt,2027-12-26,Sunday,Second Day of Christmas,Zweiter Weihnachtstag
+DE-SH,Germany: Schleswig-Holstein,2027-01-01,Friday,New Year's Day,Neujahr
+DE-SH,Germany: Schleswig-Holstein,2027-03-26,Friday,Good Friday,Karfreitag
+DE-SH,Germany: Schleswig-Holstein,2027-03-29,Monday,Easter Monday,Ostermontag
+DE-SH,Germany: Schleswig-Holstein,2027-05-01,Saturday,Labour Day,Tag der Arbeit
+DE-SH,Germany: Schleswig-Holstein,2027-05-06,Thursday,Ascension Day,Christi Himmelfahrt
+DE-SH,Germany: Schleswig-Holstein,2027-05-17,Monday,Whit Monday,Pfingstmontag
+DE-SH,Germany: Schleswig-Holstein,2027-10-03,Sunday,German Unity Day,Tag der Deutschen Einheit
+DE-SH,Germany: Schleswig-Holstein,2027-10-31,Sunday,Reformation Day,Reformationstag
+DE-SH,Germany: Schleswig-Holstein,2027-12-25,Saturday,Christmas Day,Erster Weihnachtstag
+DE-SH,Germany: Schleswig-Holstein,2027-12-26,Sunday,Second Day of Christmas,Zweiter Weihnachtstag
+DE-TH,Germany: Thüringen,2027-01-01,Friday,New Year's Day,Neujahr
+DE-TH,Germany: Thüringen,2027-03-26,Friday,Good Friday,Karfreitag
+DE-TH,Germany: Thüringen,2027-03-29,Monday,Easter Monday,Ostermontag
+DE-TH,Germany: Thüringen,2027-05-01,Saturday,Labour Day,Tag der Arbeit
+DE-TH,Germany: Thüringen,2027-05-06,Thursday,Ascension Day,Christi Himmelfahrt
+DE-TH,Germany: Thüringen,2027-05-17,Monday,Whit Monday,Pfingstmontag
+DE-TH,Germany: Thüringen,2027-09-20,Monday,World Children's Day,Weltkindertag
+DE-TH,Germany: Thüringen,2027-10-03,Sunday,German Unity Day,Tag der Deutschen Einheit
+DE-TH,Germany: Thüringen,2027-10-31,Sunday,Reformation Day,Reformationstag
+DE-TH,Germany: Thüringen,2027-12-25,Saturday,Christmas Day,Erster Weihnachtstag
+DE-TH,Germany: Thüringen,2027-12-26,Sunday,Second Day of Christmas,Zweiter Weihnachtstag
