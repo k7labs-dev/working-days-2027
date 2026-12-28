@@ -3855,7 +3855,7 @@
   {
    "code": "DE-BW",
    "name": "Germany: Baden-Württemberg",
-   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/#stunden-bw",
    "bridge": "https://k7labs.dev/bridge/germany-2027/baden-wuerttemberg/",
    "workingDays": 253,
    "holidaysOnWeekdays": 8,
@@ -4219,7 +4219,7 @@
    "code": "DE-BY",
    "name": "Germany: Bayern",
    "note": "Mariä Himmelfahrt (15. August) gilt nur in Gemeinden mit überwiegend katholischer Bevölkerung, das Augsburger Friedensfest (8. August) nur in Augsburg; beide fallen 2027 auf einen Sonntag.",
-   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/#stunden-by",
    "bridge": "https://k7labs.dev/bridge/germany-2027/bayern/",
    "workingDays": 253,
    "holidaysOnWeekdays": 8,
@@ -4582,7 +4582,7 @@
   {
    "code": "DE-BE",
    "name": "Germany: Berlin",
-   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/#stunden-be",
    "bridge": "https://k7labs.dev/bridge/germany-2027/berlin/",
    "workingDays": 255,
    "holidaysOnWeekdays": 6,
@@ -4874,7 +4874,7 @@
   {
    "code": "DE-BB",
    "name": "Germany: Brandenburg",
-   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/#stunden-bb",
    "bridge": "https://k7labs.dev/bridge/germany-2027/brandenburg/",
    "workingDays": 256,
    "holidaysOnWeekdays": 5,
@@ -5157,7 +5157,7 @@
   {
    "code": "DE-HB",
    "name": "Germany: Bremen",
-   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/#stunden-hb",
    "bridge": "https://k7labs.dev/bridge/germany-2027/bremen/",
    "workingDays": 256,
    "holidaysOnWeekdays": 5,
@@ -5426,7 +5426,7 @@
   {
    "code": "DE-HH",
    "name": "Germany: Hamburg",
-   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/#stunden-hh",
    "bridge": "https://k7labs.dev/bridge/germany-2027/hamburg/",
    "workingDays": 256,
    "holidaysOnWeekdays": 5,
@@ -5695,7 +5695,7 @@
   {
    "code": "DE-HE",
    "name": "Germany: Hessen",
-   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/#stunden-he",
    "bridge": "https://k7labs.dev/bridge/germany-2027/hessen/",
    "workingDays": 255,
    "holidaysOnWeekdays": 6,
@@ -5991,7 +5991,7 @@
   {
    "code": "DE-MV",
    "name": "Germany: Mecklenburg-Vorpommern",
-   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/#stunden-mv",
    "bridge": "https://k7labs.dev/bridge/germany-2027/mecklenburg-vorpommern/",
    "workingDays": 255,
    "holidaysOnWeekdays": 6,
@@ -6290,7 +6290,7 @@
   {
    "code": "DE-NI",
    "name": "Germany: Niedersachsen",
-   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/#stunden-ni",
    "bridge": "https://k7labs.dev/bridge/germany-2027/niedersachsen/",
    "workingDays": 256,
    "holidaysOnWeekdays": 5,
@@ -6559,7 +6559,7 @@
   {
    "code": "DE-NW",
    "name": "Germany: Nordrhein-Westfalen",
-   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/#stunden-nw",
    "bridge": "https://k7labs.dev/bridge/germany-2027/nordrhein-westfalen/",
    "workingDays": 254,
    "holidaysOnWeekdays": 7,
@@ -6885,7 +6885,7 @@
   {
    "code": "DE-RP",
    "name": "Germany: Rheinland-Pfalz",
-   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/#stunden-rp",
    "bridge": "https://k7labs.dev/bridge/germany-2027/rheinland-pfalz/",
    "workingDays": 254,
    "holidaysOnWeekdays": 7,
@@ -7211,7 +7211,7 @@
   {
    "code": "DE-SL",
    "name": "Germany: Saarland",
-   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/#stunden-sl",
    "bridge": "https://k7labs.dev/bridge/germany-2027/saarland/",
    "workingDays": 254,
    "holidaysOnWeekdays": 7,
@@ -7545,7 +7545,7 @@
    "code": "DE-SN",
    "name": "Germany: Sachsen",
    "note": "Fronleichnam (27. Mai) ist nur in einigen Gemeinden im Raum Bautzen und Kamenz Feiertag und hier nicht berücksichtigt.",
-   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/#stunden-sn",
    "bridge": "https://k7labs.dev/bridge/germany-2027/sachsen/",
    "workingDays": 255,
    "holidaysOnWeekdays": 6,
@@ -7862,7 +7862,7 @@
   {
    "code": "DE-ST",
    "name": "Germany: Sachsen-Anhalt",
-   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/#stunden-st",
    "bridge": "https://k7labs.dev/bridge/germany-2027/sachsen-anhalt/",
    "workingDays": 255,
    "holidaysOnWeekdays": 6,
@@ -8168,7 +8168,7 @@
   {
    "code": "DE-SH",
    "name": "Germany: Schleswig-Holstein",
-   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/#stunden-sh",
    "bridge": "https://k7labs.dev/bridge/germany-2027/schleswig-holstein/",
    "workingDays": 256,
    "holidaysOnWeekdays": 5,
@@ -8438,7 +8438,7 @@
    "code": "DE-TH",
    "name": "Germany: Thüringen",
    "note": "Fronleichnam (27. Mai) ist nur in Gemeinden mit überwiegend katholischer Bevölkerung im Eichsfeld Feiertag und hier nicht berücksichtigt.",
-   "workdays": "https://k7labs.dev/workdays/germany-2027/",
+   "workdays": "https://k7labs.dev/workdays/germany-2027/#stunden-th",
    "bridge": "https://k7labs.dev/bridge/germany-2027/thueringen/",
    "workingDays": 255,
    "holidaysOnWeekdays": 6,

@@ -9,7 +9,7 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Neujahr (New Year's Day)
-URL:https://k7labs.dev/workdays/germany-2027/
+URL:https://k7labs.dev/workdays/germany-2027/#stunden-bw
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -18,7 +18,7 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Heilige Drei Könige (Epiphany)
-URL:https://k7labs.dev/workdays/germany-2027/
+URL:https://k7labs.dev/workdays/germany-2027/#stunden-bw
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -27,7 +27,7 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Karfreitag (Good Friday)
-URL:https://k7labs.dev/workdays/germany-2027/
+URL:https://k7labs.dev/workdays/germany-2027/#stunden-bw
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -36,7 +36,7 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:Ostermontag (Easter Monday)
-URL:https://k7labs.dev/workdays/germany-2027/
+URL:https://k7labs.dev/workdays/germany-2027/#stunden-bw
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -45,7 +45,7 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Tag der Arbeit (Labour Day)
-URL:https://k7labs.dev/workdays/germany-2027/
+URL:https://k7labs.dev/workdays/germany-2027/#stunden-bw
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -54,7 +54,7 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:Christi Himmelfahrt (Ascension Day)
-URL:https://k7labs.dev/workdays/germany-2027/
+URL:https://k7labs.dev/workdays/germany-2027/#stunden-bw
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -63,7 +63,7 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
 SUMMARY:Pfingstmontag (Whit Monday)
-URL:https://k7labs.dev/workdays/germany-2027/
+URL:https://k7labs.dev/workdays/germany-2027/#stunden-bw
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -72,7 +72,7 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:Fronleichnam (Corpus Christi)
-URL:https://k7labs.dev/workdays/germany-2027/
+URL:https://k7labs.dev/workdays/germany-2027/#stunden-bw
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -81,7 +81,7 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20271003
 DTEND;VALUE=DATE:20271004
 SUMMARY:Tag der Deutschen Einheit (German Unity Day)
-URL:https://k7labs.dev/workdays/germany-2027/
+URL:https://k7labs.dev/workdays/germany-2027/#stunden-bw
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -90,7 +90,7 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
 SUMMARY:Allerheiligen (All Saints' Day)
-URL:https://k7labs.dev/workdays/germany-2027/
+URL:https://k7labs.dev/workdays/germany-2027/#stunden-bw
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -99,7 +99,7 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20271225
 DTEND;VALUE=DATE:20271226
 SUMMARY:Erster Weihnachtstag (Christmas Day)
-URL:https://k7labs.dev/workdays/germany-2027/
+URL:https://k7labs.dev/workdays/germany-2027/#stunden-bw
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -108,7 +108,7 @@ DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20271226
 DTEND;VALUE=DATE:20271227
 SUMMARY:Zweiter Weihnachtstag (Second Day of Christmas)
-URL:https://k7labs.dev/workdays/germany-2027/
+URL:https://k7labs.dev/workdays/germany-2027/#stunden-bw
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

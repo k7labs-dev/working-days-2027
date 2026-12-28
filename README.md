@@ -69,29 +69,29 @@ Monday to Friday, minus public holidays.
 
 | Place | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec | Year |
 | --- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
-| [Germany: Baden-Württemberg](https://k7labs.dev/workdays/germany-2027/) | 19 | 20 | 21 | 22 | 18 | 22 | 22 | 22 | 22 | 21 | 21 | 23 | **253** |
-| [Germany: Bayern](https://k7labs.dev/workdays/germany-2027/) | 19 | 20 | 21 | 22 | 18 | 22 | 22 | 22 | 22 | 21 | 21 | 23 | **253** |
-| [Germany: Berlin](https://k7labs.dev/workdays/germany-2027/) | 20 | 20 | 20 | 22 | 19 | 22 | 22 | 22 | 22 | 21 | 22 | 23 | **255** |
-| [Germany: Brandenburg](https://k7labs.dev/workdays/germany-2027/) | 20 | 20 | 21 | 22 | 19 | 22 | 22 | 22 | 22 | 21 | 22 | 23 | **256** |
-| [Germany: Bremen](https://k7labs.dev/workdays/germany-2027/) | 20 | 20 | 21 | 22 | 19 | 22 | 22 | 22 | 22 | 21 | 22 | 23 | **256** |
-| [Germany: Hamburg](https://k7labs.dev/workdays/germany-2027/) | 20 | 20 | 21 | 22 | 19 | 22 | 22 | 22 | 22 | 21 | 22 | 23 | **256** |
-| [Germany: Hessen](https://k7labs.dev/workdays/germany-2027/) | 20 | 20 | 21 | 22 | 18 | 22 | 22 | 22 | 22 | 21 | 22 | 23 | **255** |
-| [Germany: Mecklenburg-Vorpommern](https://k7labs.dev/workdays/germany-2027/) | 20 | 20 | 20 | 22 | 19 | 22 | 22 | 22 | 22 | 21 | 22 | 23 | **255** |
-| [Germany: Niedersachsen](https://k7labs.dev/workdays/germany-2027/) | 20 | 20 | 21 | 22 | 19 | 22 | 22 | 22 | 22 | 21 | 22 | 23 | **256** |
-| [Germany: Nordrhein-Westfalen](https://k7labs.dev/workdays/germany-2027/) | 20 | 20 | 21 | 22 | 18 | 22 | 22 | 22 | 22 | 21 | 21 | 23 | **254** |
-| [Germany: Rheinland-Pfalz](https://k7labs.dev/workdays/germany-2027/) | 20 | 20 | 21 | 22 | 18 | 22 | 22 | 22 | 22 | 21 | 21 | 23 | **254** |
-| [Germany: Saarland](https://k7labs.dev/workdays/germany-2027/) | 20 | 20 | 21 | 22 | 18 | 22 | 22 | 22 | 22 | 21 | 21 | 23 | **254** |
-| [Germany: Sachsen](https://k7labs.dev/workdays/germany-2027/) | 20 | 20 | 21 | 22 | 19 | 22 | 22 | 22 | 22 | 21 | 21 | 23 | **255** |
-| [Germany: Sachsen-Anhalt](https://k7labs.dev/workdays/germany-2027/) | 19 | 20 | 21 | 22 | 19 | 22 | 22 | 22 | 22 | 21 | 22 | 23 | **255** |
-| [Germany: Schleswig-Holstein](https://k7labs.dev/workdays/germany-2027/) | 20 | 20 | 21 | 22 | 19 | 22 | 22 | 22 | 22 | 21 | 22 | 23 | **256** |
-| [Germany: Thüringen](https://k7labs.dev/workdays/germany-2027/) | 20 | 20 | 21 | 22 | 19 | 22 | 22 | 22 | 21 | 21 | 22 | 23 | **255** |
+| [Germany: Baden-Württemberg](https://k7labs.dev/workdays/germany-2027/#stunden-bw) | 19 | 20 | 21 | 22 | 18 | 22 | 22 | 22 | 22 | 21 | 21 | 23 | **253** |
+| [Germany: Bayern](https://k7labs.dev/workdays/germany-2027/#stunden-by) | 19 | 20 | 21 | 22 | 18 | 22 | 22 | 22 | 22 | 21 | 21 | 23 | **253** |
+| [Germany: Berlin](https://k7labs.dev/workdays/germany-2027/#stunden-be) | 20 | 20 | 20 | 22 | 19 | 22 | 22 | 22 | 22 | 21 | 22 | 23 | **255** |
+| [Germany: Brandenburg](https://k7labs.dev/workdays/germany-2027/#stunden-bb) | 20 | 20 | 21 | 22 | 19 | 22 | 22 | 22 | 22 | 21 | 22 | 23 | **256** |
+| [Germany: Bremen](https://k7labs.dev/workdays/germany-2027/#stunden-hb) | 20 | 20 | 21 | 22 | 19 | 22 | 22 | 22 | 22 | 21 | 22 | 23 | **256** |
+| [Germany: Hamburg](https://k7labs.dev/workdays/germany-2027/#stunden-hh) | 20 | 20 | 21 | 22 | 19 | 22 | 22 | 22 | 22 | 21 | 22 | 23 | **256** |
+| [Germany: Hessen](https://k7labs.dev/workdays/germany-2027/#stunden-he) | 20 | 20 | 21 | 22 | 18 | 22 | 22 | 22 | 22 | 21 | 22 | 23 | **255** |
+| [Germany: Mecklenburg-Vorpommern](https://k7labs.dev/workdays/germany-2027/#stunden-mv) | 20 | 20 | 20 | 22 | 19 | 22 | 22 | 22 | 22 | 21 | 22 | 23 | **255** |
+| [Germany: Niedersachsen](https://k7labs.dev/workdays/germany-2027/#stunden-ni) | 20 | 20 | 21 | 22 | 19 | 22 | 22 | 22 | 22 | 21 | 22 | 23 | **256** |
+| [Germany: Nordrhein-Westfalen](https://k7labs.dev/workdays/germany-2027/#stunden-nw) | 20 | 20 | 21 | 22 | 18 | 22 | 22 | 22 | 22 | 21 | 21 | 23 | **254** |
+| [Germany: Rheinland-Pfalz](https://k7labs.dev/workdays/germany-2027/#stunden-rp) | 20 | 20 | 21 | 22 | 18 | 22 | 22 | 22 | 22 | 21 | 21 | 23 | **254** |
+| [Germany: Saarland](https://k7labs.dev/workdays/germany-2027/#stunden-sl) | 20 | 20 | 21 | 22 | 18 | 22 | 22 | 22 | 22 | 21 | 21 | 23 | **254** |
+| [Germany: Sachsen](https://k7labs.dev/workdays/germany-2027/#stunden-sn) | 20 | 20 | 21 | 22 | 19 | 22 | 22 | 22 | 22 | 21 | 21 | 23 | **255** |
+| [Germany: Sachsen-Anhalt](https://k7labs.dev/workdays/germany-2027/#stunden-st) | 19 | 20 | 21 | 22 | 19 | 22 | 22 | 22 | 22 | 21 | 22 | 23 | **255** |
+| [Germany: Schleswig-Holstein](https://k7labs.dev/workdays/germany-2027/#stunden-sh) | 20 | 20 | 21 | 22 | 19 | 22 | 22 | 22 | 22 | 21 | 22 | 23 | **256** |
+| [Germany: Thüringen](https://k7labs.dev/workdays/germany-2027/#stunden-th) | 20 | 20 | 21 | 22 | 19 | 22 | 22 | 22 | 21 | 21 | 22 | 23 | **255** |
 
 ## Files
 
 | File | What is in it |
 | --- | --- |
 | [`working-days.csv`](working-days.csv) | one line per place and month: calendar days, weekend days, holidays on weekdays, working days |
-| [`holidays.csv`](holidays.csv) | every public holiday with its date, weekday, English name and local name |
+| [`holidays.csv`](holidays.csv) | every public holiday counted here, with its date, weekday, English name and local name |
 | [`bridge-days.csv`](bridge-days.csv) | breaks around a holiday with 1 to 8 days of leave that give more than twice as many days off as leave taken |
 | [`data.json`](data.json) | all of it in one file: `places[]`, each with `code`, `workingDays`, `months[]`, `holidays[]`, `breaks[]` and `longWeekends[]` (no leave needed) |
 | [`ics/`](ics) | calendars: `holidays-<code>.ics` for every place, `bridge-days-<code>.ics` where a single day of leave makes a bridge |
@@ -115,12 +115,12 @@ The holidays are the ones that apply everywhere in the place named. Your contrac
 - **Ireland:** public holidays. Christmas Day and St Stephen's Day 2027 fall on a weekend; Irish law gives employees a day off or extra pay instead, not a fixed substitute date, so they are not counted as days off here (many employers and banks close on 27 and 28 December anyway).
 - **Germany:** the 9 holidays that apply in every state. Every state adds some of its own, so look at your state. In five of them (Brandenburg, Bremen, Hamburg, Niedersachsen, Schleswig-Holstein) the number of working days is the same as for Germany in 2027, because their extra holidays fall on a Sunday.
 - **Austria:** nationwide public holidays.
-- **France:** nationwide public holidays (jours fériés). Whit Monday is a 'solidarity day' that many employers work.
+- **France:** nationwide public holidays (jours fériés). Whit Monday is one, but some employers use it as the 'solidarity day', on which people work.
 - **Belgium:** the legal public holidays. Three of them fall on a weekend in 2027 (1 May, 15 August, 25 December). A private-sector employer has to replace each with a day off, on a date that differs from company to company. These 3 days are not counted here: with them, somebody who works Monday to Friday has 251 working days.
 - **Netherlands:** national holidays. Good Friday and Liberation Day (5 May) are not general days off in 2027 and are counted as working days.
 - **Spain:** national holidays. Each region adds its own, and towns add two local days. Assumption Day (15 August) is a Sunday in 2027 and not in the list.
 - **Italy:** national holidays. St Francis's Day (4 October) is a national holiday again from 2026; your city's patron saint day is not included.
-- **Poland:** public holidays, including Christmas Eve (a holiday since 2025). A holiday falling on a Saturday entitles employees to another day off chosen by the employer; that day is not counted here.
+- **Poland:** public holidays, including Christmas Eve (a holiday since 2025). Two fall on a Saturday in 2027 (1 May, 25 December), and each entitles employees to another day off, chosen by the employer. These 2 days are not counted here: with them, somebody who works Monday to Friday has 251 working days.
 - Bavaria (Bayern): Assumption Day (15 August) applies only in mostly Catholic municipalities, the Augsburg Peace Festival (8 August) only in Augsburg. Both fall on a Sunday in 2027.
 - Saxony (Sachsen): Corpus Christi (27 May) is a holiday only in some municipalities around Bautzen and Kamenz. Not counted.
 - Thuringia (Thüringen): Corpus Christi (27 May) is a holiday only in some municipalities of the Eichsfeld. Not counted.
@@ -129,8 +129,6 @@ The holidays are the ones that apply everywhere in the place named. Your contrac
 ## Where it comes from
 
 The holiday dates were worked out on 2026-12-23 with the Python package [holidays](https://github.com/vacanza/holidays) (version 0.111). Months and breaks are calculated from them by the same code that makes the pages on [k7labs.dev](https://k7labs.dev/). Governments can still change a holiday, so check the official list before you build a payroll on it.
-
-Other years and countries: the free [date API](https://k7labs.dev/dates/) covers 2015 to 2035 without a key.
 
 ## Who makes this
 
